@@ -5,8 +5,14 @@
 ## 今日动态
 
 ### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
-  > Native desktop apps in Rust, rendered on the CPU.
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [AniBullet/FrameEver](https://github.com/AniBullet/FrameEver)
+  > 纯本地的录屏与剪辑工具：资源库预览管理、离线字幕、按键显示。免费开源，一切只在你的电脑上。 · Local-only screen recorder and editor with a library...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [tsetseggames/zamgba](https://github.com/tsetseggames/zamgba)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [1003129155/jietuba](https://github.com/1003129155/jietuba)
+  > Open-source Windows screenshot tool with scrolling capture, annotation, OCR, translation, pinned-ima...
+
+### [JingMatrix](https://github.com/JingMatrix)
+- 🌟 👤 [JingMatrix](https://github.com/JingMatrix) Starred [Gabriel2392/SVE-2026-3546](https://github.com/Gabriel2392/SVE-2026-3546)
 
 ### [MiroKaku](https://github.com/MiroKaku)
 - 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [AdaUnlocked/2026-All-Brands-Bootloader-Unlock-Status](https://github.com/AdaUnlocked/2026-All-Brands-Bootloader-Unlock-Status)
@@ -24,19 +30,11 @@
 - 🌟 👤 [alexander-hanel](https://github.com/alexander-hanel) Starred [microsoft/WindowsProtocolTestSuites](https://github.com/microsoft/WindowsProtocolTestSuites)
   > ⭐⭐ Join us at SNIA SDC for the SMB3 IO Lab (September 28 - October 1, 2026), see upcoming Interopera...
 
-### [divyam234](https://github.com/divyam234)
-- 🌟 👤 [divyam234](https://github.com/divyam234) Starred [rustic-rs/rustic](https://github.com/rustic-rs/rustic)
-  > rustic - fast, encrypted, and deduplicated backups powered by Rust
-
 ### [eastmountyxz](https://github.com/eastmountyxz)
 - 🌟 👤 [eastmountyxz](https://github.com/eastmountyxz) Starred [morluto/rea](https://github.com/morluto/rea)
   > Reverse engineer anything with agents, from app behavior down to native binaries.
 - 🍴 👤 [eastmountyxz](https://github.com/eastmountyxz) Forked [morluto/rea](https://github.com/morluto/rea) to [eastmountyxz/rea](https://github.com/eastmountyxz/rea)
   > Reverse engineer anything with agents, from app behavior down to native binaries.
-
-### [evilbinary](https://github.com/evilbinary)
-- 🌟 👤 [evilbinary](https://github.com/evilbinary) Starred [AI-FanGe/A-MicroRobot-that-can-Rollerskate](https://github.com/AI-FanGe/A-MicroRobot-that-can-Rollerskate)
-  > A small desktop robot with LLM-based interactions and reinforcement learning capabilities that you c...
 
 ### [sekaiacg](https://github.com/sekaiacg)
 - 🌟 👤 [sekaiacg](https://github.com/sekaiacg) Starred [k4yt3x/EfiMirage](https://github.com/k4yt3x/EfiMirage)
@@ -62,5 +60,5 @@
 
 
 ---
-*最后更新于 2026-11-28 17:55:19 UTC*
+*最后更新于 2026-11-28 23:18:38 UTC*
 *历史记录保存在 `archive` 目录中。*
