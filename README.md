@@ -8,10 +8,6 @@
 - 🍴 👤 [AloneMonkey](https://github.com/AloneMonkey) Forked [dailydotdev/awesome-developer-essentials](https://github.com/dailydotdev/awesome-developer-essentials) to [AloneMonkey/awesome-developer-essentials](https://github.com/AloneMonkey/awesome-developer-essentials)
   > A curated list of tools, platforms, browser extensions and resources for staying informed, productiv...
 
-### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [FleetingEcho/lazygitGo](https://github.com/FleetingEcho/lazygitGo)
-  > A lightweight native Git desktop app powered by Lazygit. Line-level staging, visual commit graph, wo...
-
 ### [KuNgia09](https://github.com/KuNgia09)
 - 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [jiyin004-jpg/ommega](https://github.com/jiyin004-jpg/ommega)
   > Ommega three-end system: A/B-side Magisk modules, relay server, and B-side Android app
@@ -34,5 +30,5 @@
 
 
 ---
-*最后更新于 2026-11-29 14:58:57 UTC*
+*最后更新于 2026-11-29 22:05:14 UTC*
 *历史记录保存在 `archive` 目录中。*
