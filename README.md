@@ -1,34 +1,40 @@
-# 每日 GitHub 动态 (2026-11-29)
+# 每日 GitHub 动态 (2026-11-30)
 
 我关注用户的今日公开动态 (每60分钟更新)。
 
 ## 今日动态
 
-### [AloneMonkey](https://github.com/AloneMonkey)
-- 🍴 👤 [AloneMonkey](https://github.com/AloneMonkey) Forked [dailydotdev/awesome-developer-essentials](https://github.com/dailydotdev/awesome-developer-essentials) to [AloneMonkey/awesome-developer-essentials](https://github.com/AloneMonkey/awesome-developer-essentials)
-  > A curated list of tools, platforms, browser extensions and resources for staying informed, productiv...
+### [Haleclipse](https://github.com/Haleclipse)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)
+  > reims-vgpu is an experimental virtual GPU for macOS guests
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [aimen08/noty](https://github.com/aimen08/noty)
+  > Sticky notes that live at the edge of your screen. Native macOS, SwiftUI + AppKit, local-only with e...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [JoeyZzZzZz/treasure-map](https://github.com/JoeyZzZzZz/treasure-map)
+  > A firmware map for your AI agent, served over MCP. Finds dangerous call sites across a whole firmwar...
 
-### [KuNgia09](https://github.com/KuNgia09)
-- 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [jiyin004-jpg/ommega](https://github.com/jiyin004-jpg/ommega)
-  > Ommega three-end system: A/B-side Magisk modules, relay server, and B-side Android app
-- 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [Andrea-lyz/LKM-PathMask](https://github.com/Andrea-lyz/LKM-PathMask)
-  > Android LKM path masking module with KernelSU WebUI, blacklist scope, persistent config, and diagnos...
-- 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [qwq233/OhMyKeymint](https://github.com/qwq233/OhMyKeymint)
-- 🍴 👤 [KuNgia09](https://github.com/KuNgia09) Forked [qwq233/OhMyKeymint](https://github.com/qwq233/OhMyKeymint) to [KuNgia09/OhMyKeymint](https://github.com/KuNgia09/OhMyKeymint)
+### [MouriNaruto](https://github.com/MouriNaruto)
+- 🌟 👤 [MouriNaruto](https://github.com/MouriNaruto) Starred [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan)
+  > ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or mult...
 
-### [mcdulltii](https://github.com/mcdulltii)
-- 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [mw00/project-maya](https://github.com/mw00/project-maya)
-  > Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4...
-- 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [alesha-pro/tools](https://github.com/alesha-pro/tools)
-  > Tools, ComfyUI workflows and benchmark configs from a 4x RTX 3090 local-inference rig
-- 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
-  > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+### [SivanLiu](https://github.com/SivanLiu)
+- 🌟 👤 [SivanLiu](https://github.com/SivanLiu) Starred [stablyai/orca](https://github.com/stablyai/orca)
+  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
 
-### [scc-tw](https://github.com/scc-tw)
-- 🌟 👤 [scc-tw](https://github.com/scc-tw) Starred [pg83/solo](https://github.com/pg83/solo)
-  > Portable Linux binaries, solved
+### [phodal](https://github.com/phodal)
+- 🌟 👤 [phodal](https://github.com/phodal) Starred [letta-ai/letta-code](https://github.com/letta-ai/letta-code)
+  > Agents that self-improve with experience
+- 🌟 👤 [phodal](https://github.com/phodal) Starred [AgentMemoryRepo/agentmemoryrepo](https://github.com/AgentMemoryRepo/agentmemoryrepo)
+  > Spec for Agent Memory Repo
+
+### [sonyps5201314](https://github.com/sonyps5201314)
+- 🌟 👤 [sonyps5201314](https://github.com/sonyps5201314) Starred [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT)
+  > A free Windows-compatible Operating System
+
+### [ys1231](https://github.com/ys1231)
+- 🌟 👤 [ys1231](https://github.com/ys1231) Starred [MG1937/rust_ASC](https://github.com/MG1937/rust_ASC)
+  > Rust ASC is a super FAST and lightweight Android decompiler designed for Agents/Mobile Researchers.
 
 
 ---
-*最后更新于 2026-11-29 22:05:14 UTC*
+*最后更新于 2026-11-30 03:55:37 UTC*
 *历史记录保存在 `archive` 目录中。*
