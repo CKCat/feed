@@ -1,115 +1,81 @@
-# 每日 GitHub 动态 (2026-12-02)
+# 每日 GitHub 动态 (2026-12-03)
 
 我关注用户的今日公开动态 (每60分钟更新)。
 
 ## 今日动态
 
 ### [0xbinder](https://github.com/0xbinder)
-- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [va1kar1e/hbctool](https://github.com/va1kar1e/hbctool)
-  > Hermes Bytecode Reverse Engineering Tool (Assemble/Disassemble Hermes Bytecode)
-- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [P1sec/hermes-dec](https://github.com/P1sec/hermes-dec)
-  > A reverse engineering tool for decompiling and disassembling the React Native Hermes bytecode
+- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [palera1n/palera1n](https://github.com/palera1n/palera1n)
+  > Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.
+- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [Kirlif/HBC-Tool](https://github.com/Kirlif/HBC-Tool)
+  > Forked from fbongtrop/hbctool
 
-### [0xdea](https://github.com/0xdea)
-- 🌟 👤 [0xdea](https://github.com/0xdea) Starred [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver)
-
-### [ErodedElk](https://github.com/ErodedElk)
-- 🍴 👤 [ErodedElk](https://github.com/ErodedElk) Forked [gungnir-sanye/tee-attestation-extraction](https://github.com/gungnir-sanye/tee-attestation-extraction) to [ErodedElk/tee-attestation-extraction](https://github.com/ErodedElk/tee-attestation-extraction)
-  > Android TEE/KeyMint 技术研究：Keybox 与 RKP/DICE 原理、三台设备实践记录和验证方法 | Android TEE/KeyMint research notes on ...
+### [Dere3046](https://github.com/Dere3046)
+- 🌟 👤 [Dere3046](https://github.com/Dere3046) Starred [virtualagc/virtualagc](https://github.com/virtualagc/virtualagc)
+  > Virtual Apollo Guidance Computer (AGC) software
+- 🍴 👤 [Dere3046](https://github.com/Dere3046) Forked [virtualagc/virtualagc](https://github.com/virtualagc/virtualagc) to [Dere3046/AGCdroid](https://github.com/Dere3046/AGCdroid)
+  > Virtual Apollo Guidance Computer (AGC) software
 
 ### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community)
-  > Community managed domain list. Generate geosite.dat for V2Ray.
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [xai-org/xai-sdk-ts](https://github.com/xai-org/xai-sdk-ts)
-  > The official TypeScript SDK for the SpaceXAI API
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ampersandru/VectorDash](https://github.com/ampersandru/VectorDash)
-  > Local, full Windows search replacement, clipboard manager, and launcher: files, apps, settings and s...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [illegal-instruction-co/rememex](https://github.com/illegal-instruction-co/rememex)
-  > semantic search for your local files find by meaning, not keywords. 120+ file types, OCR, MCP server...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Ryukotsuki/PokemonShowdownPro](https://github.com/Ryukotsuki/PokemonShowdownPro)
-  > An enhanced Pokémon Showdown desktop client with a custom Pro theme, Showdex integration, battle his...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [pokemon-labs/hoenn](https://github.com/pokemon-labs/hoenn)
-  > Simulator
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [afnleaf/pokepastefix](https://github.com/afnleaf/pokepastefix)
-  > chrome extension to replace missing pokepast.es images
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Zrp200/pscapture](https://github.com/Zrp200/pscapture)
-  > A Node.js application to make gifs or videos out of notable moments in a Pokemon Showdown! replay
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ferretgeek/prokbot-plus](https://github.com/ferretgeek/prokbot-plus)
-  > 在自己的服务器上运行 Grok Bot，用自己选的模型；支持 Windows、Android、网页版等客户端（非官方）。Self-host Grok Bot with the models you c...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [huacnlee/omamail](https://github.com/huacnlee/omamail)
-  > Omarchy mail plugin with Gmail, HEY and IMAP supports.
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [huacnlee/pobt](https://github.com/huacnlee/pobt)
-  > Path of Building (Path of Exile 1 and 2) with a translated interface
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [huacnlee/noop](https://github.com/huacnlee/noop)
-  > Your own AI team, so your day can be a no-op.
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [aningdev/shadcn-nsh](https://github.com/aningdev/shadcn-nsh)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [InSnh-Gd/Garnet](https://github.com/InSnh-Gd/Garnet)
-  > Standalone open-source AMD RDNA 4 GPU and display driver stack for x86_64 macOS
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [xintu1314/screenbench](https://github.com/xintu1314/screenbench)
-  > Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigra...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [spedr/pikapro-engine](https://github.com/spedr/pikapro-engine)
-  > A fast Pokémon battle simulator
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [margelo/nitro-ui](https://github.com/margelo/nitro-ui)
-  > Build native iOS and Android apps with React and TypeScript.
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Blackman99/deskfolk](https://github.com/Blackman99/deskfolk)
-  > Open source alternative for Grok Bot/Muse/Dots + Codex/Claude/Antigravity GUI. Preserve better UI/UX...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [madcodelife/jot](https://github.com/madcodelife/jot)
-  > A quick-notes app for macOS that you share with Claude
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [huacnlee/nsvim](https://github.com/huacnlee/nsvim)
-  > nsvim: a modal code editor with Vim or normal mode.
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [gfhdhytghd/HyprCapture](https://github.com/gfhdhytghd/HyprCapture)
-  > The best screenshot tool for Hyprland
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [worldssmalleststudio/iss](https://github.com/worldssmalleststudio/iss)
-  > Iced Style Sheet: compile-time Tailwind CSS v4 utilities and typed builders for Rust Iced, verified ...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [mpociot/claude-siri-ai](https://github.com/mpociot/claude-siri-ai)
-  > Experimental macOS 27 App Intents model delegation provider backed by Claude Code
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [anhao/ai-pose-gallery-zh](https://github.com/anhao/ai-pose-gallery-zh)
-  > 中文版 AI 姿势参考图库 · 1439 组 / 2878 张图片 / 完整汉化 · 零依赖静态画廊
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [QwenLM/Qwen-Image-Layered](https://github.com/QwenLM/Qwen-Image-Layered)
+  > Qwen-Image-Layered: Layered Decomposition for Inherent Editablity
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [GXSZone/ClipboardX](https://github.com/GXSZone/ClipboardX)
+  > Fast, 100% offline, encrypted cross-platform clipboard manager & account vault built with Rust + GPU...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [dofastted/rtm](https://github.com/dofastted/rtm)
+  > A fast replacement for the Windows Task Manager, with a live meter in the taskbar
 
-### [MiroKaku](https://github.com/MiroKaku)
-- 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [stablyai/orca](https://github.com/stablyai/orca)
-  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
+### [SivanLiu](https://github.com/SivanLiu)
+- 🌟 👤 [SivanLiu](https://github.com/SivanLiu) Starred [ginobefun/BestBlogs](https://github.com/ginobefun/BestBlogs)
+  > bestblogs.dev - 汇集顶级编程、人工智能、产品、科技文章，大语言模型摘要评分辅助阅读，探索编程和技术未来
 
-### [crazyguitar](https://github.com/crazyguitar)
-- 🌟 👤 [crazyguitar](https://github.com/crazyguitar) Starred [Tencent-Hunyuan/UniRL](https://github.com/Tencent-Hunyuan/UniRL)
-  > UniRL is a Framework for Unified Multimodal Model Reinforcement Learning
+### [Whitebird0](https://github.com/Whitebird0)
+- 🌟 👤 [Whitebird0](https://github.com/Whitebird0) Starred [skirbe/CVM-4.1.4](https://github.com/skirbe/CVM-4.1.4)
 
-### [dqzg12300](https://github.com/dqzg12300)
-- 🌟 👤 [dqzg12300](https://github.com/dqzg12300) Starred [mmdoctor/google-pro-helper](https://github.com/mmdoctor/google-pro-helper)
+### [bmax121](https://github.com/bmax121)
+- 🌟 👤 [bmax121](https://github.com/bmax121) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
+  > Run macOS applications on your Windows desktop, with a background runtime and integrated app windows...
 
-### [evilpan](https://github.com/evilpan)
-- 🌟 👤 [evilpan](https://github.com/evilpan) Starred [tyrchen/chime](https://github.com/tyrchen/chime)
-  > 100% offline Apple Silicon neural Chinese Pinyin IME (64 MB 4-bit Qwen3-6L base + Rank-8 Multi-LoRA ...
-
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/sleigh](https://github.com/wazabin/sleigh)
-  > SLEIGH processor specification parser and instruction decoder
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/pcode](https://github.com/wazabin/pcode)
-  > Shared p-code vocabulary, source-shaped AST, operators, and diagnostics
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [wazabin/qcode](https://github.com/wazabin/qcode)
-  > Typed SSA-style p-code IR for binary analysis, modelled after Ghidra's p-code
+### [jonpalmisc](https://github.com/jonpalmisc)
+- 🌟 👤 [jonpalmisc](https://github.com/jonpalmisc) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
+  > Agent skills
 
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata)
-  > Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSe...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [agiresearch/ASB](https://github.com/agiresearch/ASB)
-  > Agent Security Bench (ASB)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [uiuc-kang-lab/InjecAgent](https://github.com/uiuc-kang-lab/InjecAgent)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ethz-spylab/agentdojo](https://github.com/ethz-spylab/agentdojo)
-  > A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [xhOwenMa/AutoDojo](https://github.com/xhOwenMa/AutoDojo)
-  > Code for "AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents"
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [SaFo-Lab/AgentDyn](https://github.com/SaFo-Lab/AgentDyn)
-  > The official implementation of the paper "AgentDyn: Are Your Agent Security Defenses Deployable in R...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [LumineResearch/Lumine2](https://github.com/LumineResearch/Lumine2)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [wrong-nebula/forma](https://github.com/wrong-nebula/forma)
-  > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/exl3-fast-quant](https://github.com/MiaAI-Lab/exl3-fast-quant)
+  > Bit-exact CUDA & Python speedups for ExLlamaV3 (EXL3) quantization (1.8x-2.5x faster, zero quality r...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io)
+  > Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budg...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
+  > Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash to...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [doveide/dove](https://github.com/doveide/dove)
+  > The code editor with an agent team built in. Native, written in Rust, free and open source.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [v-code01/phantom](https://github.com/v-code01/phantom)
+  > Zero-copy multi-agent LLM KV-cache serving on Apple Silicon Unified Memory
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
+  > Hindsight: Agent Memory That Learns
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [adybag14-cyber/Abliteration](https://github.com/adybag14-cyber/Abliteration)
+  > The most complete abliteration handbook on the internet: every method, setup, bleeding-edge techniqu...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [andyrdt/refusal_direction](https://github.com/andyrdt/refusal_direction)
+  > Code and results accompanying the paper "Refusal in Language Models Is Mediated by a Single Directio...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/Ablagent](https://github.com/Blackfrost-AI/Ablagent)
+  > Evidence-first, architecture-aware DWM research runtime and DWMIP protocol — extending abliteration/...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [YuanBoXie/DeepRefusal](https://github.com/YuanBoXie/DeepRefusal)
+  > [EMNLP2025 Findings] Beyond Surface Alignment: Rebuilding LLMs Safety Mechanism via Probabilisticall...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/Blackfrost-Benchmarks](https://github.com/Blackfrost-AI/Blackfrost-Benchmarks)
+  > Public, cryptographically verifiable benchmark receipts, raw reasoning traces, and reproducible eval...
 
-### [zu1k](https://github.com/zu1k)
-- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [0xfe-project/eta](https://github.com/0xfe-project/eta)
-  > Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.
+### [mustime](https://github.com/mustime)
+- 🌟 👤 [mustime](https://github.com/mustime) Starred [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+  > The best way to control Claude Code, Codex and more from any computer or phone
+
+### [pwnipc](https://github.com/pwnipc)
+- 🌟 👤 [pwnipc](https://github.com/pwnipc) Starred [28Zaaky/IMSIcatcher](https://github.com/28Zaaky/IMSIcatcher)
+  > IMSI Catcher platform that deploys a rogue GSM cell to intercept SMS, inject messages and track mobi...
+
+### [sunface](https://github.com/sunface)
+- 🌟 👤 [sunface](https://github.com/sunface) Starred [Mahongzuo/SlimeFableWeb](https://github.com/Mahongzuo/SlimeFableWeb)
+  > SlimeWeb
 
 
 ---
-*最后更新于 2026-12-02 23:48:13 UTC*
+*最后更新于 2026-12-03 23:34:00 UTC*
 *历史记录保存在 `archive` 目录中。*
