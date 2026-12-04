@@ -1,81 +1,59 @@
-# 每日 GitHub 动态 (2026-12-03)
+# 每日 GitHub 动态 (2026-12-04)
 
 我关注用户的今日公开动态 (每60分钟更新)。
 
 ## 今日动态
 
-### [0xbinder](https://github.com/0xbinder)
-- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [palera1n/palera1n](https://github.com/palera1n/palera1n)
-  > Jailbreak for A8 through A11, T2 devices, on iOS/iPadOS/tvOS 15.0, bridgeOS 5.0 and higher.
-- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [Kirlif/HBC-Tool](https://github.com/Kirlif/HBC-Tool)
-  > Forked from fbongtrop/hbctool
+### [5ec1cff](https://github.com/5ec1cff)
+- 🌟 👤 [5ec1cff](https://github.com/5ec1cff) Starred [Xocio/CZero](https://github.com/Xocio/CZero)
+  > A system cache cleaning and optimisation module made just for Android.
 
 ### [Dere3046](https://github.com/Dere3046)
-- 🌟 👤 [Dere3046](https://github.com/Dere3046) Starred [virtualagc/virtualagc](https://github.com/virtualagc/virtualagc)
-  > Virtual Apollo Guidance Computer (AGC) software
-- 🍴 👤 [Dere3046](https://github.com/Dere3046) Forked [virtualagc/virtualagc](https://github.com/virtualagc/virtualagc) to [Dere3046/AGCdroid](https://github.com/Dere3046/AGCdroid)
-  > Virtual Apollo Guidance Computer (AGC) software
+- 🌟 👤 [Dere3046](https://github.com/Dere3046) Starred [Alhkxsj/mesa](https://github.com/Alhkxsj/mesa)
+  > Mesa panvk with a pan_kmod kbase backend for vendor mali_kbase (PLC110 / MT6991)
 
 ### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [QwenLM/Qwen-Image-Layered](https://github.com/QwenLM/Qwen-Image-Layered)
-  > Qwen-Image-Layered: Layered Decomposition for Inherent Editablity
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [GXSZone/ClipboardX](https://github.com/GXSZone/ClipboardX)
-  > Fast, 100% offline, encrypted cross-platform clipboard manager & account vault built with Rust + GPU...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [dofastted/rtm](https://github.com/dofastted/rtm)
-  > A fast replacement for the Windows Task Manager, with a live meter in the taskbar
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [sqlpxc/airhand](https://github.com/sqlpxc/airhand)
+  > High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)
+  > OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automat...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [RayrenSX/iPhoneMirror](https://github.com/RayrenSX/iPhoneMirror)
+  > Local Windows iPhone/iPad mirroring over USB and AirPlay with D3D11 preview, multi-device sessions, ...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [xland/DraftDepot](https://github.com/xland/DraftDepot)
+  > DraftDepot 稿仓
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [xland/DUI](https://github.com/xland/DUI)
+  > 仅支持Windows，体积小，无依赖，性能好，内存占用低的GUI开发框架
 
-### [SivanLiu](https://github.com/SivanLiu)
-- 🌟 👤 [SivanLiu](https://github.com/SivanLiu) Starred [ginobefun/BestBlogs](https://github.com/ginobefun/BestBlogs)
-  > bestblogs.dev - 汇集顶级编程、人工智能、产品、科技文章，大语言模型摘要评分辅助阅读，探索编程和技术未来
+### [MiroKaku](https://github.com/MiroKaku)
+- 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)
+  > dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purg...
 
-### [Whitebird0](https://github.com/Whitebird0)
-- 🌟 👤 [Whitebird0](https://github.com/Whitebird0) Starred [skirbe/CVM-4.1.4](https://github.com/skirbe/CVM-4.1.4)
+### [Umiade](https://github.com/Umiade)
+- 🌟 👤 [Umiade](https://github.com/Umiade) Starred [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux)
+  > XNU as a loadable kernel module inside Linux (macOS personality for arm64 Linux)
 
-### [bmax121](https://github.com/bmax121)
-- 🌟 👤 [bmax121](https://github.com/bmax121) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
-  > Run macOS applications on your Windows desktop, with a background runtime and integrated app windows...
+### [crazyguitar](https://github.com/crazyguitar)
+- 🌟 👤 [crazyguitar](https://github.com/crazyguitar) Starred [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)
 
-### [jonpalmisc](https://github.com/jonpalmisc)
-- 🌟 👤 [jonpalmisc](https://github.com/jonpalmisc) Starred [janestreet/agent_skills](https://github.com/janestreet/agent_skills)
-  > Agent skills
-
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [MiaAI-Lab/exl3-fast-quant](https://github.com/MiaAI-Lab/exl3-fast-quant)
-  > Bit-exact CUDA & Python speedups for ExLlamaV3 (EXL3) quantization (1.8x-2.5x faster, zero quality r...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io)
-  > Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budg...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [microsoft/FreeHand](https://github.com/microsoft/FreeHand)
-  > Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash to...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [doveide/dove](https://github.com/doveide/dove)
-  > The code editor with an agent team built in. Native, written in Rust, free and open source.
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [v-code01/phantom](https://github.com/v-code01/phantom)
-  > Zero-copy multi-agent LLM KV-cache serving on Apple Silicon Unified Memory
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [hindsightai/hindsight](https://github.com/hindsightai/hindsight)
-  > Hindsight: Agent Memory That Learns
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [adybag14-cyber/Abliteration](https://github.com/adybag14-cyber/Abliteration)
-  > The most complete abliteration handbook on the internet: every method, setup, bleeding-edge techniqu...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [andyrdt/refusal_direction](https://github.com/andyrdt/refusal_direction)
-  > Code and results accompanying the paper "Refusal in Language Models Is Mediated by a Single Directio...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/Ablagent](https://github.com/Blackfrost-AI/Ablagent)
-  > Evidence-first, architecture-aware DWM research runtime and DWMIP protocol — extending abliteration/...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [YuanBoXie/DeepRefusal](https://github.com/YuanBoXie/DeepRefusal)
-  > [EMNLP2025 Findings] Beyond Surface Alignment: Rebuilding LLMs Safety Mechanism via Probabilisticall...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Blackfrost-AI/Blackfrost-Benchmarks](https://github.com/Blackfrost-AI/Blackfrost-Benchmarks)
-  > Public, cryptographically verifiable benchmark receipts, raw reasoning traces, and reproducible eval...
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [svespalec/OutsideIn](https://github.com/svespalec/OutsideIn)
+  > PoC for OutsideIn, an undocumented Windows 11 anti-tamper feature to lock admins out of a process wi...
 
 ### [mustime](https://github.com/mustime)
-- 🌟 👤 [mustime](https://github.com/mustime) Starred [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
-  > The best way to control Claude Code, Codex and more from any computer or phone
+- 🌟 👤 [mustime](https://github.com/mustime) Starred [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)
+  > Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux a...
 
-### [pwnipc](https://github.com/pwnipc)
-- 🌟 👤 [pwnipc](https://github.com/pwnipc) Starred [28Zaaky/IMSIcatcher](https://github.com/28Zaaky/IMSIcatcher)
-  > IMSI Catcher platform that deploys a rogue GSM cell to intercept SMS, inject messages and track mobi...
+### [sekaiacg](https://github.com/sekaiacg)
+- 🌟 👤 [sekaiacg](https://github.com/sekaiacg) Starred [wxxsfxyzm/MiAirDrop](https://github.com/wxxsfxyzm/MiAirDrop)
+  > Enable AirDrop in MiShare for Mi canoe devices
+- 🍴 👤 [sekaiacg](https://github.com/sekaiacg) Forked [wxxsfxyzm/MiAirDrop](https://github.com/wxxsfxyzm/MiAirDrop) to [sekaiacg/MiAirDrop](https://github.com/sekaiacg/MiAirDrop)
+  > Enable AirDrop in MiShare for Mi canoe devices
 
-### [sunface](https://github.com/sunface)
-- 🌟 👤 [sunface](https://github.com/sunface) Starred [Mahongzuo/SlimeFableWeb](https://github.com/Mahongzuo/SlimeFableWeb)
-  > SlimeWeb
+### [ybdt](https://github.com/ybdt)
+- 🌟 👤 [ybdt](https://github.com/ybdt) Starred [earendil-works/pi](https://github.com/earendil-works/pi)
+  > AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 
 
 ---
-*最后更新于 2026-12-03 23:34:00 UTC*
+*最后更新于 2026-12-04 12:49:12 UTC*
 *历史记录保存在 `archive` 目录中。*
