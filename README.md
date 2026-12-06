@@ -1,77 +1,39 @@
-# 每日 GitHub 动态 (2026-12-05)
+# 每日 GitHub 动态 (2026-12-06)
 
 我关注用户的今日公开动态 (每60分钟更新)。
 
 ## 今日动态
 
-### [BryanGIG](https://github.com/BryanGIG)
-- 🌟 👤 [BryanGIG](https://github.com/BryanGIG) Starred [0xSufi/fable-jailbreak](https://github.com/0xSufi/fable-jailbreak)
-  > Anthropic's Fable jailbreak for Claude Code CLI
-
-### [Dere3046](https://github.com/Dere3046)
-- 🌟 👤 [Dere3046](https://github.com/Dere3046) Starred [Dere3046/fakekern](https://github.com/Dere3046/fakekern)
-  > A loadable kernel module for spoofing the kernel version
-- 🌟 👤 [Dere3046](https://github.com/Dere3046) Starred [Dere3046/modprobe](https://github.com/Dere3046/modprobe)
-  > A loadable kernel module loader tailored for Android.
-
-### [ErodedElk](https://github.com/ErodedElk)
-- 🌟 👤 [ErodedElk](https://github.com/ErodedElk) Starred [OpenMOSS/MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS)
-  > An open-source model family for long-form speech, dialogue synthesis, voice design, sound effects, a...
+### [F8LEFT](https://github.com/F8LEFT)
+- 🍴 👤 [F8LEFT](https://github.com/F8LEFT) Forked [zeropl/2FA](https://github.com/zeropl/2FA) to [F8LEFT/2FA](https://github.com/F8LEFT/2FA)
+  > 2FA 在你的浏览器里把一个 2FA 密钥算成实时的 6 位验证码。没有服务器、不用注册、没有数据库——每个"账号"就是一条可收藏的网址，密钥藏在它的 # 片段里（浏览器永远不会把 # 片段发到网络上...
 
 ### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [2218164692/Frida-GUI-Helper](https://github.com/2218164692/Frida-GUI-Helper)
-  > Lightweight Tauri 2 + Rust + Vue 3 Frida workbench (~2.7 MB) for Android, jailbroken iOS, Remote/Tok...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [TsudaKageyu/minhook](https://github.com/TsudaKageyu/minhook)
-  > The Minimalistic x86/x64 API Hooking Library for Windows
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [crismakes/Seven](https://github.com/crismakes/Seven)
-  > A native macOS menu bar app for AI translation, screenshot annotation, and on-device text recognitio...
-- 🍴 👤 [Haleclipse](https://github.com/Haleclipse) Forked [ridiculousfish/regress](https://github.com/ridiculousfish/regress) to [Haleclipse/regress](https://github.com/Haleclipse/regress)
-  > REGex in Rust with EcmaScript Syntax
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [imetn/calends](https://github.com/imetn/calends)
-  > The settlement day for everything you subscribe to — a self-hosted, AI-native subscription ledger wi...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Byron/dua-cli](https://github.com/Byron/dua-cli)
-  > View disk space usage and delete unwanted data, fast.
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [k7airos/PastePlus](https://github.com/k7airos/PastePlus)
-  > Native clipboard history, screenshot & scrolling capture, auto-zoom screen recording, pin-to-screen,...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [1Than499/CopyBox](https://github.com/1Than499/CopyBox)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [yuan278501381/Tools3000](https://github.com/yuan278501381/Tools3000)
-  > Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [kilolonion/agent-vscreen](https://github.com/kilolonion/agent-vscreen)
+  > A background virtual screen on your Android phone for any AI agent, on the phone, a computer or the ...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [davidxifeng/livliv-nsh](https://github.com/davidxifeng/livliv-nsh)
+  > LivLiv 2.5D 角色与 VRM 3D 虚拟形象播放器的 NSH 实现
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [koisama0411/act-combat-design](https://github.com/koisama0411/act-combat-design)
+  > 二次元 / 动作游戏（ACT）战斗设计方法论 + 行业知识库，任意 AI agent（Claude、GPT、Cursor…）可用。设计玩家角色与 Boss → 审阅级 HTML + 落地资源表；招式集...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [nya-owo/cloudy](https://github.com/nya-owo/cloudy)
+  > Cloudy：原生、轻量的第三方网易云音乐桌面客户端
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [kmgcc/Muci](https://github.com/kmgcc/Muci)
+  > 一个开源 macOS 本地音乐播放器，支持 apple 风格动态歌词、实时音频可视化，可选接入 Apple Music 等外部播放源，并提供各种独特风格的播放界面。
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [obselate/goo](https://github.com/obselate/goo)
+  > A retained desktop UI framework for G#, rendered directly with Vulkan.
 
-### [Mufanc](https://github.com/Mufanc)
-- 🌟 👤 [Mufanc](https://github.com/Mufanc) Starred [FoloToy/ai-passport](https://github.com/FoloToy/ai-passport)
-  > FOLOTOY AI Passport develop resources for Agent
-
-### [T5ive](https://github.com/T5ive)
-- 🌟 👤 [T5ive](https://github.com/T5ive) Starred [Zaneris/passenger](https://github.com/Zaneris/passenger)
-  > An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powe...
-
-### [alexander-hanel](https://github.com/alexander-hanel)
-- 🌟 👤 [alexander-hanel](https://github.com/alexander-hanel) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
-  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
-
-### [eversinc33](https://github.com/eversinc33)
-- 🌟 👤 [eversinc33](https://github.com/eversinc33) Starred [pgarba/kraftwerk](https://github.com/pgarba/kraftwerk)
-  > An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX...
+### [SeeFlowerX](https://github.com/SeeFlowerX)
+- 🌟 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Starred [XingChenRS/qc-hawi-customloader](https://github.com/XingChenRS/qc-hawi-customloader)
+  > Customize the boot chain on any hawi device
+- 🍴 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Forked [XingChenRS/qc-hawi-customloader](https://github.com/XingChenRS/qc-hawi-customloader) to [SeeFlowerX/qc-hawi-customloader](https://github.com/SeeFlowerX/qc-hawi-customloader)
+  > Customize the boot chain on any hawi device
 
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Tsotchke-Corporation/GeoRefine](https://github.com/Tsotchke-Corporation/GeoRefine)
-  > GeoRefine lossless and mixed-precision model codec, C17/CUDA/HIP/Eshkol GLC-UNI1 decode runtime, com...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ibelick/skills](https://github.com/ibelick/skills)
-  > Making things with agents.
-
-### [sekaiacg](https://github.com/sekaiacg)
-- 🍴 👤 [sekaiacg](https://github.com/sekaiacg) Forked [XingChenRS/qc-hawi-customloader](https://github.com/XingChenRS/qc-hawi-customloader) to [sekaiacg/qc-hawi-customloader](https://github.com/sekaiacg/qc-hawi-customloader)
-  > Customize the boot chain on any hawi device
-- 🌟 👤 [sekaiacg](https://github.com/sekaiacg) Starred [XingChenRS/qc-hawi-customloader](https://github.com/XingChenRS/qc-hawi-customloader)
-  > Customize the boot chain on any hawi device
-
-### [sunwm518](https://github.com/sunwm518)
-- 🍴 👤 [sunwm518](https://github.com/sunwm518) Forked [HydraDragonAntivirus/HydraDragonAntivirus](https://github.com/HydraDragonAntivirus/HydraDragonAntivirus) to [sunwm518/HydraDragonAntivirus](https://github.com/sunwm518/HydraDragonAntivirus)
-  > Dynamic and static analysis with Real Time Malware Analysis with Antivirus for Windows, including op...
-- 🍴 👤 [sunwm518](https://github.com/sunwm518) Forked [vrdons/evbunpack-rs](https://github.com/vrdons/evbunpack-rs) to [sunwm518/evbunpack-rs](https://github.com/sunwm518/evbunpack-rs)
-  > Rust implementation of Enigma Virtual Box Unpacker
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [aels/redcat](https://github.com/aels/redcat)
+  > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
 
 
 ---
-*最后更新于 2026-12-05 21:06:19 UTC*
+*最后更新于 2026-12-06 02:56:38 UTC*
 *历史记录保存在 `archive` 目录中。*
