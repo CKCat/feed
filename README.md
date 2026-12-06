@@ -4,24 +4,20 @@
 
 ## 今日动态
 
+### [5ec1cff](https://github.com/5ec1cff)
+- 🌟 👤 [5ec1cff](https://github.com/5ec1cff) Starred [carlelieser/shizzi](https://github.com/carlelieser/shizzi)
+  > Rootless wifi-tethering bypass for Android with Shizuku.
+
 ### [F8LEFT](https://github.com/F8LEFT)
 - 🍴 👤 [F8LEFT](https://github.com/F8LEFT) Forked [zeropl/2FA](https://github.com/zeropl/2FA) to [F8LEFT/2FA](https://github.com/F8LEFT/2FA)
   > 2FA 在你的浏览器里把一个 2FA 密钥算成实时的 6 位验证码。没有服务器、不用注册、没有数据库——每个"账号"就是一条可收藏的网址，密钥藏在它的 # 片段里（浏览器永远不会把 # 片段发到网络上...
 
 ### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [kilolonion/agent-vscreen](https://github.com/kilolonion/agent-vscreen)
-  > A background virtual screen on your Android phone for any AI agent, on the phone, a computer or the ...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [davidxifeng/livliv-nsh](https://github.com/davidxifeng/livliv-nsh)
-  > LivLiv 2.5D 角色与 VRM 3D 虚拟形象播放器的 NSH 实现
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [koisama0411/act-combat-design](https://github.com/koisama0411/act-combat-design)
-  > 二次元 / 动作游戏（ACT）战斗设计方法论 + 行业知识库，任意 AI agent（Claude、GPT、Cursor…）可用。设计玩家角色与 Boss → 审阅级 HTML + 落地资源表；招式集...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [nya-owo/cloudy](https://github.com/nya-owo/cloudy)
-  > Cloudy：原生、轻量的第三方网易云音乐桌面客户端
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [kmgcc/Muci](https://github.com/kmgcc/Muci)
-  > 一个开源 macOS 本地音乐播放器，支持 apple 风格动态歌词、实时音频可视化，可选接入 Apple Music 等外部播放源，并提供各种独特风格的播放界面。
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [TelegramMessenger/Loom](https://github.com/TelegramMessenger/Loom)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [obselate/goo](https://github.com/obselate/goo)
-  > A retained desktop UI framework for G#, rendered directly with Vulkan.
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [weavon/weavon](https://github.com/weavon/weavon)
+  > Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG ...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [jhaizhou-ops/S2Arm](https://github.com/jhaizhou-ops/S2Arm)
+  > Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to A...
 
 ### [SeeFlowerX](https://github.com/SeeFlowerX)
 - 🌟 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Starred [XingChenRS/qc-hawi-customloader](https://github.com/XingChenRS/qc-hawi-customloader)
@@ -29,11 +25,27 @@
 - 🍴 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Forked [XingChenRS/qc-hawi-customloader](https://github.com/XingChenRS/qc-hawi-customloader) to [SeeFlowerX/qc-hawi-customloader](https://github.com/SeeFlowerX/qc-hawi-customloader)
   > Customize the boot chain on any hawi device
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [aels/redcat](https://github.com/aels/redcat)
-  > Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a c...
+### [T5ive](https://github.com/T5ive)
+- 🌟 👤 [T5ive](https://github.com/T5ive) Starred [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)
+  > Run macOS applications on your Windows desktop, with a background runtime and integrated app windows...
+
+### [cinit](https://github.com/cinit)
+- 🌟 👤 [cinit](https://github.com/cinit) Starred [weenas/castbay](https://github.com/weenas/castbay)
+  > CastBay 映湾投屏: a free, open-source AirPlay and DLNA receiver for Android big screens — TVs, TV boxes,...
+
+### [ybdt](https://github.com/ybdt)
+- 🌟 👤 [ybdt](https://github.com/ybdt) Starred [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+  > DeepSeek Harness: Everything is a Plugin.
+
+### [ys1231](https://github.com/ys1231)
+- 🌟 👤 [ys1231](https://github.com/ys1231) Starred [Tencent/BqLog](https://github.com/Tencent/BqLog)
+  > A lightweight, high-performance, industrial-grade cross-language logging library (C++/Java/C#/Kotlin...
+
+### [zu1k](https://github.com/zu1k)
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [0xtlt/forge](https://github.com/0xtlt/forge)
+  > Forge: a Rust-only codegen backend (LLVM replacement) written in Rust, aarch64-apple-darwin first
 
 
 ---
-*最后更新于 2026-12-06 02:56:38 UTC*
+*最后更新于 2026-12-06 11:27:14 UTC*
 *历史记录保存在 `archive` 目录中。*
