@@ -10,20 +10,6 @@
 - 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [KDE/kdeconnect-android](https://github.com/KDE/kdeconnect-android)
   > Native Android port of the KDE Connect Qt app
 
-### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [chobitsX/githalo](https://github.com/chobitsX/githalo)
-  > A fast, native desktop Git client built with Rust and GPUI. Multi-repo grouped sync dashboard, async...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [LIghtJUNction/MagicNet](https://github.com/LIghtJUNction/MagicNet)
-  > Rooted Android networking and traffic routing with sing-box, per-app rules, DNS and Tailscale. Suppo...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [KyuubiRan/Shellscaled](https://github.com/KyuubiRan/Shellscaled)
-  > Tailscale for rooted Android with Magisk and KernelSU
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [realmorrisliu/nsh-ui-sdk](https://github.com/realmorrisliu/nsh-ui-sdk)
-  > Composable headless UI behaviors and semantic runtime Agent Bridge for Native Shell (NSH) — TSX nshm...
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [caoxing9/nsh-shadcn](https://github.com/caoxing9/nsh-shadcn)
-  > shadcn/ui for NSH (Native Shell), in Rust: the same components and look, on native views
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Nanboom233/agy-ccline](https://github.com/Nanboom233/agy-ccline)
-  > Claude Code statusLine wrapper for Antigravity CLI (agy)
-
 ### [JingMatrix](https://github.com/JingMatrix)
 - 🍴 👤 [JingMatrix](https://github.com/JingMatrix) Forked [HexHive/taemu](https://github.com/HexHive/taemu) to [JingMatrix/taemu](https://github.com/JingMatrix/taemu)
 
@@ -31,13 +17,21 @@
 - 🌟 👤 [MouriNaruto](https://github.com/MouriNaruto) Starred [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard)
   > Windows 10/11 DWM (dwm.exe) & input stability daemon: fixes desktop and mouse stutter under heavy CP...
 
+### [P4nda0s](https://github.com/P4nda0s)
+- 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [stablyai/orca](https://github.com/stablyai/orca)
+  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
+
+### [crazyguitar](https://github.com/crazyguitar)
+- 🍴 👤 [crazyguitar](https://github.com/crazyguitar) Forked [Mercor-Intelligence/archipelago](https://github.com/Mercor-Intelligence/archipelago) to [crazyguitar/archipelago](https://github.com/crazyguitar/archipelago)
+  > Harness for running and evaluating AI agents against RL environments
+
 ### [evilbinary](https://github.com/evilbinary)
 - 🌟 👤 [evilbinary](https://github.com/evilbinary) Starred [tc39/test262](https://github.com/tc39/test262)
   > Official ECMAScript Conformance Test Suite
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [larpcity/larp](https://github.com/larpcity/larp)
-  > larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit ...
+### [ihciah](https://github.com/ihciah)
+- 🍴 👤 [ihciah](https://github.com/ihciah) Forked [lavs9/obsidian-ghostty-terminal](https://github.com/lavs9/obsidian-ghostty-terminal) to [ihciah/obsidian-ghostty-terminal](https://github.com/ihciah/obsidian-ghostty-terminal)
+  > True Ghostty terminal (libghostty-vt WASM) embedded in Obsidian – pixel-perfect terminal with your r...
 
 ### [mustime](https://github.com/mustime)
 - 🌟 👤 [mustime](https://github.com/mustime) Starred [xikhar/pixelcore](https://github.com/xikhar/pixelcore)
@@ -57,7 +51,11 @@
 - 🌟 👤 [ybdt](https://github.com/ybdt) Starred [EgeBalci/DriveLock-DiskProtection-LPE-PoC](https://github.com/EgeBalci/DriveLock-DiskProtection-LPE-PoC)
   > DriveLock DiskProtection LPE PoC for DLCrypt.sys, the DriveLock SE “Encryption driver” (version 26.2...
 
+### [yujincheng08](https://github.com/yujincheng08)
+- 🌟 👤 [yujincheng08](https://github.com/yujincheng08) Starred [lvmaple/minas_plugin](https://github.com/lvmaple/minas_plugin)
+  > 自用的小米nas插件，需要ssh后使用
+
 
 ---
-*最后更新于 2026-12-08 11:36:31 UTC*
+*最后更新于 2026-12-08 23:01:28 UTC*
 *历史记录保存在 `archive` 目录中。*
