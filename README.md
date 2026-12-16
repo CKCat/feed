@@ -4,13 +4,34 @@
 
 ## 今日动态
 
+### [20000s](https://github.com/20000s)
+- 🌟 👤 [20000s](https://github.com/20000s) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
+  > The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th...
+
+### [Dere3046](https://github.com/Dere3046)
+- 🍴 👤 [Dere3046](https://github.com/Dere3046) Forked [bszapp/MadeInHeaven](https://github.com/bszapp/MadeInHeaven) to [Dere3046/MadeInHeaven](https://github.com/Dere3046/MadeInHeaven)
+  > 时间要开始加速喽！
+
+### [Haleclipse](https://github.com/Haleclipse)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [shreya-d2604/wlinux](https://github.com/shreya-d2604/wlinux)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [thesysdev/openui](https://github.com/thesysdev/openui)
+  > The Open Standard for Generative UI
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [loomhand/shuttle](https://github.com/loomhand/shuttle)
+  > Local computer-use host: agents drive your own macOS or Windows desktop over MCP stdio, with your ow...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [LizardByte/libvirtualhid](https://github.com/LizardByte/libvirtualhid)
+  > Cross-platform C++ virtual HID library.
+
 ### [LLeavesG](https://github.com/LLeavesG)
 - 🌟 👤 [LLeavesG](https://github.com/LLeavesG) Starred [0xeb/zwordsql](https://github.com/0xeb/zwordsql)
   > Vibe Reverse Engineer and Decompile with zwordsql and your coding agent
 
-### [MiroKaku](https://github.com/MiroKaku)
-- 🍴 👤 [MiroKaku](https://github.com/MiroKaku) Forked [AlroviOfficial/RoZod](https://github.com/AlroviOfficial/RoZod) to [MiroKaku/RoZod](https://github.com/MiroKaku/RoZod)
-  > A TypeScript wrapper for the Roblox API
+### [Mufanc](https://github.com/Mufanc)
+- 🌟 👤 [Mufanc](https://github.com/Mufanc) Starred [yaagl/yet-another-anime-game-launcher](https://github.com/yaagl/yet-another-anime-game-launcher)
+  > Discord server https://discord.gg/HrV52MgSC2
+
+### [dqzg12300](https://github.com/dqzg12300)
+- 🌟 👤 [dqzg12300](https://github.com/dqzg12300) Starred [gungnir-sanye/tee-attestation-extraction](https://github.com/gungnir-sanye/tee-attestation-extraction)
+  > Android TEE/KeyMint 技术研究：Keybox 与 RKP/DICE 原理、三台设备实践记录和验证方法 | Android TEE/KeyMint research notes on ...
 
 ### [mcdulltii](https://github.com/mcdulltii)
 - 🌟 👤 [mcdulltii](https://github.com/mcdulltii) Starred [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
@@ -25,6 +46,8 @@
   > Qwen4-35B-A3B NVFP4 + DFlash2 on one DGX Spark (GB10): 259 tok/s single, 685 tok/s at 4 (sparkDash)....
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Edge0-AI/Edge0](https://github.com/Edge0-AI/Edge0)
   > Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights,...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shinh/elvm](https://github.com/shinh/elvm)
+  > EsoLangVM Compiler Infrastructure
 
 ### [zu1k](https://github.com/zu1k)
 - 🍴 👤 [zu1k](https://github.com/zu1k) Forked [akfamily/akquant](https://github.com/akfamily/akquant) to [zu1k/akquant](https://github.com/zu1k/akquant)
@@ -34,5 +57,5 @@
 
 
 ---
-*最后更新于 2026-12-16 04:04:04 UTC*
+*最后更新于 2026-12-16 15:46:32 UTC*
 *历史记录保存在 `archive` 目录中。*
