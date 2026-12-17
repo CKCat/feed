@@ -4,6 +4,16 @@
 
 ## 今日动态
 
+### [0xbinder](https://github.com/0xbinder)
+- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+  > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
+
+### [Dere3046](https://github.com/Dere3046)
+- 🌟 👤 [Dere3046](https://github.com/Dere3046) Starred [MoyerZhang-Claude/link-downloader](https://github.com/MoyerZhang-Claude/link-downloader)
+  > 链接解析下载器：视频和网盘链接解析下载，电脑版 + 安卓版（Python / Go）
+- 🍴 👤 [Dere3046](https://github.com/Dere3046) Forked [MoyerZhang-Claude/link-downloader](https://github.com/MoyerZhang-Claude/link-downloader) to [Dere3046/link-downloader](https://github.com/Dere3046/link-downloader)
+  > 链接解析下载器：视频和网盘链接解析下载，电脑版 + 安卓版（Python / Go）
+
 ### [Haleclipse](https://github.com/Haleclipse)
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Surfire/Lumen](https://github.com/Surfire/Lumen)
   > Millisecond whole-disk file search, Open/Save Quick Switch, PDF highlight & free offline AI for macO...
@@ -14,6 +24,15 @@
   > Install SideStore through a Swift Playgrounds app with NO computer!
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust)
   > Anthropic's client library for the Claude API (public beta)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ClashLite/Clash-Lite](https://github.com/ClashLite/Clash-Lite)
+  > Lightweight desktop proxy client built with Rust, GPUI and Concord. Source available for noncommerci...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [nildeveloper/SideRescue](https://github.com/nildeveloper/SideRescue)
+  > SideRescue：运行于 Pocket Distro（ARM64 Linux）的轻量级 iOS 自签管理器
+
+### [JingMatrix](https://github.com/JingMatrix)
+- 🌟 👤 [JingMatrix](https://github.com/JingMatrix) Starred [bkerler/exploit_me](https://github.com/bkerler/exploit_me)
+  > Very vulnerable ARM/AARCH64 application (CTF style exploitation tutorial with 35 vulnerability techn...
 
 ### [P4nda0s](https://github.com/P4nda0s)
 - 🌟 👤 [P4nda0s](https://github.com/P4nda0s) Starred [Noelo-Lab/kuna](https://github.com/Noelo-Lab/kuna)
@@ -23,23 +42,37 @@
 - 🌟 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Starred [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace)
   > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
 
+### [Umiade](https://github.com/Umiade)
+- 🌟 👤 [Umiade](https://github.com/Umiade) Starred [Noelo-Lab/kuna](https://github.com/Noelo-Lab/kuna)
+  > An agent-optimized decompiler built to explore the scientific limits of agentic development and use.
+
 ### [alexander-hanel](https://github.com/alexander-hanel)
 - 🌟 👤 [alexander-hanel](https://github.com/alexander-hanel) Starred [MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks)
   > DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold
 
-### [evilbinary](https://github.com/evilbinary)
-- 🌟 👤 [evilbinary](https://github.com/evilbinary) Starred [charmbracelet/crush](https://github.com/charmbracelet/crush)
-  > Glamourous agentic coding for all 💘
-- 🌟 👤 [evilbinary](https://github.com/evilbinary) Starred [anomalyco/opencode](https://github.com/anomalyco/opencode)
-  > The open source coding agent.
+### [axhlzy](https://github.com/axhlzy)
+- 🌟 👤 [axhlzy](https://github.com/axhlzy) Starred [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace)
+  > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
+
+### [ihciah](https://github.com/ihciah)
+- 🍴 👤 [ihciah](https://github.com/ihciah) Forked [filipef101/alt-tab-macos-free](https://github.com/filipef101/alt-tab-macos-free) to [ihciah/alt-tab-macos-free](https://github.com/ihciah/alt-tab-macos-free)
+  > AltTab with the Pro gating removed, rebuilt from upstream daily. GPL-3.0, in both directions.
 
 ### [momo5502](https://github.com/momo5502)
 - 🌟 👤 [momo5502](https://github.com/momo5502) Starred [tandasat/barevisor](https://github.com/tandasat/barevisor)
   > A bare minimum hypervisor on AMD and Intel processors for learners.
 
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [zaehuncho/Lethe](https://github.com/zaehuncho/Lethe)
+  > Build-time protection for x64 Windows PE files: a packer with a native no-CRT stub, a custom VM with...
+
 ### [phodal](https://github.com/phodal)
 - 🚀 👤 [phodal](https://github.com/phodal) Made [phodal/memora](https://github.com/phodal/memora) public
   > Local-first, project-scoped memory for coding agents. Rust library, CLI and MCP server.
+
+### [tiann](https://github.com/tiann)
+- 🌟 👤 [tiann](https://github.com/tiann) Starred [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)
+  > Voice-driven agent that operates an iPhone in real time, running on the phone.
 
 ### [ylh440104](https://github.com/ylh440104)
 - 🚀 👤 [ylh440104](https://github.com/ylh440104) Made [ylh440104/annas-archive](https://github.com/ylh440104/annas-archive) public
@@ -66,8 +99,9 @@
   > Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
 - 🌟 👤 [zu1k](https://github.com/zu1k) Starred [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
   > The headless browser for AI agents and web scraping
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [huacnlee/nex](https://github.com/huacnlee/nex)
 
 
 ---
-*最后更新于 2026-12-17 09:29:12 UTC*
+*最后更新于 2026-12-17 16:14:52 UTC*
 *历史记录保存在 `archive` 目录中。*
