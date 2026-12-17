@@ -8,6 +8,16 @@
 - 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
   > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
 
+### [0xdea](https://github.com/0xdea)
+- 🌟 👤 [0xdea](https://github.com/0xdea) Starred [AgusNicco/DirtyWrap](https://github.com/AgusNicco/DirtyWrap)
+- 🍴 👤 [0xdea](https://github.com/0xdea) Forked [AgusNicco/DirtyWrap](https://github.com/AgusNicco/DirtyWrap) to [0xdea/dirtywrap](https://github.com/0xdea/dirtywrap)
+- 🍴 👤 [0xdea](https://github.com/0xdea) Forked [whirlylabs/rustbunny](https://github.com/whirlylabs/rustbunny) to [0xdea/rustbunny](https://github.com/0xdea/rustbunny)
+  > A User-Space TCP Port Scanner for Linux based on the Portbunny Algorithm
+
+### [Admirepowered](https://github.com/Admirepowered)
+- 🌟 👤 [Admirepowered](https://github.com/Admirepowered) Starred [yappologistic/CUI](https://github.com/yappologistic/CUI)
+  > Native UI components for C: about 150 of them, with spring motion and full keyboard support. Windows...
+
 ### [Dere3046](https://github.com/Dere3046)
 - 🌟 👤 [Dere3046](https://github.com/Dere3046) Starred [MoyerZhang-Claude/link-downloader](https://github.com/MoyerZhang-Claude/link-downloader)
   > 链接解析下载器：视频和网盘链接解析下载，电脑版 + 安卓版（Python / Go）
@@ -25,10 +35,12 @@
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [anthropics/anthropic-sdk-rust](https://github.com/anthropics/anthropic-sdk-rust)
   > Anthropic's client library for the Claude API (public beta)
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ClashLite/Clash-Lite](https://github.com/ClashLite/Clash-Lite)
-  > Lightweight desktop proxy client built with Rust, GPUI and Concord. Source available for noncommerci...
+  > Lightweight desktop proxy client built with Rust, NSH and Concord. Source available for noncommercia...
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [nildeveloper/SideRescue](https://github.com/nildeveloper/SideRescue)
   > SideRescue：运行于 Pocket Distro（ARM64 Linux）的轻量级 iOS 自签管理器
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [FJH03/cstrike19_src](https://github.com/FJH03/cstrike19_src)
+  > CSGO 2019 泄露源码
 
 ### [JingMatrix](https://github.com/JingMatrix)
 - 🌟 👤 [JingMatrix](https://github.com/JingMatrix) Starred [bkerler/exploit_me](https://github.com/bkerler/exploit_me)
@@ -42,6 +54,10 @@
 - 🌟 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Starred [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace)
   > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
 
+### [SsageParuders](https://github.com/SsageParuders)
+- 🌟 👤 [SsageParuders](https://github.com/SsageParuders) Starred [ubicomplab/rppg-web](https://github.com/ubicomplab/rppg-web)
+  > This is a web demo for camera-based PPG sensing (rPPG). 
+
 ### [Umiade](https://github.com/Umiade)
 - 🌟 👤 [Umiade](https://github.com/Umiade) Starred [Noelo-Lab/kuna](https://github.com/Noelo-Lab/kuna)
   > An agent-optimized decompiler built to explore the scientific limits of agentic development and use.
@@ -53,6 +69,10 @@
 ### [axhlzy](https://github.com/axhlzy)
 - 🌟 👤 [axhlzy](https://github.com/axhlzy) Starred [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace)
   > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
+
+### [divyam234](https://github.com/divyam234)
+- 🌟 👤 [divyam234](https://github.com/divyam234) Starred [zed-industries/gpui](https://github.com/zed-industries/gpui)
+  > A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 
 ### [ihciah](https://github.com/ihciah)
 - 🍴 👤 [ihciah](https://github.com/ihciah) Forked [filipef101/alt-tab-macos-free](https://github.com/filipef101/alt-tab-macos-free) to [ihciah/alt-tab-macos-free](https://github.com/ihciah/alt-tab-macos-free)
@@ -69,10 +89,6 @@
 ### [phodal](https://github.com/phodal)
 - 🚀 👤 [phodal](https://github.com/phodal) Made [phodal/memora](https://github.com/phodal/memora) public
   > Local-first, project-scoped memory for coding agents. Rust library, CLI and MCP server.
-
-### [tiann](https://github.com/tiann)
-- 🌟 👤 [tiann](https://github.com/tiann) Starred [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)
-  > Voice-driven agent that operates an iPhone in real time, running on the phone.
 
 ### [ylh440104](https://github.com/ylh440104)
 - 🚀 👤 [ylh440104](https://github.com/ylh440104) Made [ylh440104/annas-archive](https://github.com/ylh440104/annas-archive) public
@@ -100,8 +116,10 @@
 - 🌟 👤 [zu1k](https://github.com/zu1k) Starred [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)
   > The headless browser for AI agents and web scraping
 - 🌟 👤 [zu1k](https://github.com/zu1k) Starred [huacnlee/nex](https://github.com/huacnlee/nex)
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [lucide-icons/lucide](https://github.com/lucide-icons/lucide)
+  > Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library tha...
 
 
 ---
-*最后更新于 2026-12-17 16:14:52 UTC*
+*最后更新于 2026-12-17 20:54:54 UTC*
 *历史记录保存在 `archive` 目录中。*
