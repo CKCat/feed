@@ -8,11 +8,28 @@
 - 🌟 👤 [0xSh4dy](https://github.com/0xSh4dy) Starred [GrigoryEvko/crucible](https://github.com/GrigoryEvko/crucible)
   > Performant and safe next-gen ML framework
 
+### [Al1ex](https://github.com/Al1ex)
+- 🌟 👤 [Al1ex](https://github.com/Al1ex) Starred [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX)
+  > Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the ope...
+- 🌟 👤 [Al1ex](https://github.com/Al1ex) Starred [Sycun/CyberStrikeAI](https://github.com/Sycun/CyberStrikeAI)
+  > CyberStrikeAI 个人维护主线：日常修复、功能优化与验证；选定改动通过独立 fork 向上游贡献。
+- 🌟 👤 [Al1ex](https://github.com/Al1ex) Starred [moyunseclab/Gatyusha](https://github.com/moyunseclab/Gatyusha)
+
+### [Haleclipse](https://github.com/Haleclipse)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Aniket-508/openui-nsh](https://github.com/Aniket-508/openui-nsh)
+  > OpenUI renderer for Native Shell
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ningruoruo-commits/crab-runway](https://github.com/ningruoruo-commits/crab-runway)
+  > A 42-action animated crab that mounts on the composer of your existing chat frontend.
+
 ### [KuNgia09](https://github.com/KuNgia09)
 - 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace)
   > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
 - 🍴 👤 [KuNgia09](https://github.com/KuNgia09) Forked [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace) to [KuNgia09/KernelTrace](https://github.com/KuNgia09/KernelTrace)
   > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
+- 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [tiann/iDroid](https://github.com/tiann/iDroid)
+  > Open an app. You're in iOS.
+- 🍴 👤 [KuNgia09](https://github.com/KuNgia09) Forked [tiann/iDroid](https://github.com/tiann/iDroid) to [KuNgia09/iDroid](https://github.com/KuNgia09/iDroid)
+  > Open an app. You're in iOS.
 
 ### [MiroKaku](https://github.com/MiroKaku)
 - 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
@@ -30,6 +47,15 @@
   > Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Sil...
 - 🌟 👤 [Umiade](https://github.com/Umiade) Starred [swapgs64/VMPeel](https://github.com/swapgs64/VMPeel)
   > Autonomus vmp unpacker
+- 🌟 👤 [Umiade](https://github.com/Umiade) Starred [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid)
+  > 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real L...
+
+### [divyam234](https://github.com/divyam234)
+- 🌟 👤 [divyam234](https://github.com/divyam234) Starred [UdayKhare09/jcow414-openwrt](https://github.com/UdayKhare09/jcow414-openwrt)
+
+### [momo5502](https://github.com/momo5502)
+- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [stablyai/orca](https://github.com/stablyai/orca)
+  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
 
 ### [mpast](https://github.com/mpast)
 - 🍴 👤 [mpast](https://github.com/mpast) Forked [midudev/brechas.es](https://github.com/midudev/brechas.es) to [mpast/brechas.es](https://github.com/mpast/brechas.es)
@@ -40,7 +66,19 @@
   > Autonomus vmp unpacker
 - 🍴 👤 [sunwm518](https://github.com/sunwm518) Forked [TheCjw/dr-themida-tracer](https://github.com/TheCjw/dr-themida-tracer) to [sunwm518/dr-themida-tracer](https://github.com/sunwm518/dr-themida-tracer)
 
+### [yujincheng08](https://github.com/yujincheng08)
+- 🍴 👤 [yujincheng08](https://github.com/yujincheng08) Forked [Dr-TSNG/altdb](https://github.com/Dr-TSNG/altdb) to [LSPosed/AltDusB](https://github.com/LSPosed/AltDusB)
+  > A KernelSU module that provides alternative adb server over local network
+
+### [zu1k](https://github.com/zu1k)
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [nwtgck/kakuji](https://github.com/nwtgck/kakuji)
+  > Linux in an unprivileged process. Full root privileges inside, ordinary user privileges outside. Boo...
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+  > A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid)
+  > 📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real L...
+
 
 ---
-*最后更新于 2026-12-19 13:48:39 UTC*
+*最后更新于 2026-12-19 18:02:37 UTC*
 *历史记录保存在 `archive` 目录中。*
