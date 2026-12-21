@@ -4,6 +4,10 @@
 
 ## 今日动态
 
+### [0xbinder](https://github.com/0xbinder)
+- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [0xbinder/android-userland-fuzzing](https://github.com/0xbinder/android-userland-fuzzing)
+  > Android userland fuzzing using AF++ frida mode for Modern Android
+
 ### [5ec1cff](https://github.com/5ec1cff)
 - 🍴 👤 [5ec1cff](https://github.com/5ec1cff) Forked [Asterisk4Magisk/asteriskd](https://github.com/Asterisk4Magisk/asteriskd) to [5ec1cff/asteriskd](https://github.com/5ec1cff/asteriskd)
 
@@ -18,6 +22,8 @@
   > Boot macOS 27 natively on Snapdragon X Elite (Lenovo Yoga Slim 7x) · 在骁龙 X Elite 上原生运行 macOS
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [techlinn/MemPE](https://github.com/techlinn/MemPE)
   > Windows PE memory dumper and rebuilder for loaded and manually mapped EXEs and DLLs
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ktiays/UiUi](https://github.com/ktiays/UiUi)
+  > UIKit-style cross-platform C++20 UI framework with views, controls, navigation, gestures, spring ani...
 
 ### [KuNgia09](https://github.com/KuNgia09)
 - 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [ylh440104/cve-2026-98432-chain](https://github.com/ylh440104/cve-2026-98432-chain)
@@ -39,6 +45,18 @@
 - 🌟 👤 [dqzg12300](https://github.com/dqzg12300) Starred [sidex15/susfs4ksu-module](https://github.com/sidex15/susfs4ksu-module)
   > An addon root hiding service for KernelSU
 
+### [eversinc33](https://github.com/eversinc33)
+- 🌟 👤 [eversinc33](https://github.com/eversinc33) Starred [joshuaswarren/neuralsplice](https://github.com/joshuaswarren/neuralsplice)
+  > NeuralSplice — Adaptive cross-engine inference runtime with Neural Reflex and Neural Conductor
+
+### [jonpalmisc](https://github.com/jonpalmisc)
+- 🌟 👤 [jonpalmisc](https://github.com/jonpalmisc) Starred [optima-manent/ABCurves](https://github.com/optima-manent/ABCurves)
+  > ABCurves – human mouse motion, generated in real time.
+
+### [locus-x64](https://github.com/locus-x64)
+- 🌟 👤 [locus-x64](https://github.com/locus-x64) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
+  > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
+
 ### [pwnipc](https://github.com/pwnipc)
 - 🌟 👤 [pwnipc](https://github.com/pwnipc) Starred [frankheat/gingersnap](https://github.com/frankheat/gingersnap)
   > Android HTTP(S) intercepting proxy, fully on-device
@@ -55,5 +73,5 @@
 
 
 ---
-*最后更新于 2026-12-21 16:34:53 UTC*
+*最后更新于 2026-12-21 23:25:37 UTC*
 *历史记录保存在 `archive` 目录中。*
