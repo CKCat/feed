@@ -1,67 +1,11 @@
-# 每日 GitHub 动态 (2026-12-20)
+# 每日 GitHub 动态 (2026-12-21)
 
 我关注用户的今日公开动态 (每60分钟更新)。
 
 ## 今日动态
 
-### [0xbinder](https://github.com/0xbinder)
-- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [0xbinder/darksword-kexploit](https://github.com/0xbinder/darksword-kexploit)
-  > iOS <=26.0.1 DarkSword Kernel Exploit reimplemented in Objective-C
-
-### [Al1ex](https://github.com/Al1ex)
-- 🌟 👤 [Al1ex](https://github.com/Al1ex) Starred [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)
-  > ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findin...
-
-### [AloneMonkey](https://github.com/AloneMonkey)
-- 🍴 👤 [AloneMonkey](https://github.com/AloneMonkey) Forked [devtoolsd/devtoolsd](https://github.com/devtoolsd/devtoolsd) to [AloneMonkey/devtoolsd](https://github.com/AloneMonkey/devtoolsd)
-  > Developers wiki!
-
-### [CYRUS-STUDIO](https://github.com/CYRUS-STUDIO)
-- 🌟 👤 [CYRUS-STUDIO](https://github.com/CYRUS-STUDIO) Starred [lidongyooo/GumTrace](https://github.com/lidongyooo/GumTrace)
-  > 基于 Frida Gum (Stalker) 引擎的 ARM64 动态指令追踪工具，支持 Android 和 iOS 平台。
-- 🌟 👤 [CYRUS-STUDIO](https://github.com/CYRUS-STUDIO) Starred [imj01y/trace-ui](https://github.com/imj01y/trace-ui)
-  > 高性能 ARM64 执行 trace 可视化分析工具
-
-### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [riya-amemiya/Dartel](https://github.com/riya-amemiya/Dartel)
-  > A fast terminal emulator written in Rust. 
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [anomalyco/darkline](https://github.com/anomalyco/darkline)
-  > Darkline: a free, native PDF reader and editor
-
-### [LLeavesG](https://github.com/LLeavesG)
-- 🌟 👤 [LLeavesG](https://github.com/LLeavesG) Starred [HoneyWhiteCloud/credguard](https://github.com/HoneyWhiteCloud/credguard)
-  > Lightweight Rust + eBPF privilege escalation and post-exploitation monitor for rooted Android — pure...
-
-### [SsageParuders](https://github.com/SsageParuders)
-- 🌟 👤 [SsageParuders](https://github.com/SsageParuders) Starred [lxf746/outlook-auto-register](https://github.com/lxf746/outlook-auto-register)
-  > Microsoft Outlook Fluent Web API 协议注册工具（纯协议，无浏览器依赖）
-
-### [T5ive](https://github.com/T5ive)
-- 🌟 👤 [T5ive](https://github.com/T5ive) Starred [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
-  > Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
-- 🌟 👤 [T5ive](https://github.com/T5ive) Starred [DrWhax/unfairplay](https://github.com/DrWhax/unfairplay)
-  > Decrypt IPA's on MacOS
-
-### [ergrelet](https://github.com/ergrelet)
-- 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [SamuelTulach/obfuscator-samples](https://github.com/SamuelTulach/obfuscator-samples)
-  > Windows x86_64 programs, ranging from "Hello, World!" to more complex ones, each with its source cod...
-
-### [es3n1n](https://github.com/es3n1n)
-- 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
-  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
-
-### [ys1231](https://github.com/ys1231)
-- 🌟 👤 [ys1231](https://github.com/ys1231) Starred [bug-bit/fckvip](https://github.com/bug-bit/fckvip)
-  > 一个解锁部分软件会员与拓展功能增强的模块
-
-### [yujincheng08](https://github.com/yujincheng08)
-- 🌟 👤 [yujincheng08](https://github.com/yujincheng08) Starred [openai/math](https://github.com/openai/math)
-
-### [zu1k](https://github.com/zu1k)
-- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [HyNetworks/hysteria](https://github.com/HyNetworks/hysteria)
-  > Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software
-
+你关注的用户今天还没有新的公开动态。
 
 ---
-*最后更新于 2026-12-20 20:25:49 UTC*
+*最后更新于 2026-12-21 00:08:22 UTC*
 *历史记录保存在 `archive` 目录中。*
