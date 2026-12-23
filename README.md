@@ -4,6 +4,27 @@
 
 ## 今日动态
 
+### [0xbinder](https://github.com/0xbinder)
+- 🍴 👤 [0xbinder](https://github.com/0xbinder) Forked [deepseek-ai/DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3) to [0xbinder/DeepSeek-V3](https://github.com/0xbinder/DeepSeek-V3)
+
+### [Haleclipse](https://github.com/Haleclipse)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [Ikaleio/dubias](https://github.com/Ikaleio/dubias)
+  > Model fingerprint detection with a shared Web and Bun CLI reference bank
+
+### [KaisenAmin](https://github.com/KaisenAmin)
+- 🌟 👤 [KaisenAmin](https://github.com/KaisenAmin) Starred [ShayanFaghihi/Micro-Bit-Sound-Note](https://github.com/ShayanFaghihi/Micro-Bit-Sound-Note)
+  > A C++ app that can get sound from a micro:bit v2 and show the note
+
+### [KyuubiRan](https://github.com/KyuubiRan)
+- 🌟 👤 [KyuubiRan](https://github.com/KyuubiRan) Starred [MFC-Creations/NeteaseCloudMusicApi](https://github.com/MFC-Creations/NeteaseCloudMusicApi)
+  > 网易云音乐 Node.js API service re-enhanced
+
+### [MiroKaku](https://github.com/MiroKaku)
+- 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [anomalyco/blood](https://github.com/anomalyco/blood)
+  > A stupidly fast language for building anything.
+- 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [waw666waw666/RegisterHub](https://github.com/waw666waw666/RegisterHub)
+  > 万能注册机模板 | Universal Auto-Registration Template
+
 ### [SivanLiu](https://github.com/SivanLiu)
 - 🌟 👤 [SivanLiu](https://github.com/SivanLiu) Starred [tu95/Skypro](https://github.com/tu95/Skypro)
   > Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, p...
@@ -13,6 +34,12 @@
 ### [crazyguitar](https://github.com/crazyguitar)
 - 🌟 👤 [crazyguitar](https://github.com/crazyguitar) Starred [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)
   > NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal w...
+- 🌟 👤 [crazyguitar](https://github.com/crazyguitar) Starred [DAGroup-PKU/ResearchBoost-Agent](https://github.com/DAGroup-PKU/ResearchBoost-Agent)
+  > An autonomous agent that profiles, optimizes, and validates AI training code.
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vitruves/msvc-osx](https://github.com/Vitruves/msvc-osx)
+  > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
 
 ### [ybdt](https://github.com/ybdt)
 - 🌟 👤 [ybdt](https://github.com/ybdt) Starred [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
@@ -26,5 +53,5 @@
 
 
 ---
-*最后更新于 2026-12-23 06:59:36 UTC*
+*最后更新于 2026-12-23 14:45:24 UTC*
 *历史记录保存在 `archive` 目录中。*
