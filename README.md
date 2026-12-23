@@ -25,6 +25,10 @@
 - 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [waw666waw666/RegisterHub](https://github.com/waw666waw666/RegisterHub)
   > 万能注册机模板 | Universal Auto-Registration Template
 
+### [Mrack](https://github.com/Mrack)
+- 🌟 👤 [Mrack](https://github.com/Mrack) Starred [yzddmr6/onepluspad-2pro-macos](https://github.com/yzddmr6/onepluspad-2pro-macos)
+  > 在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite)
+
 ### [SivanLiu](https://github.com/SivanLiu)
 - 🌟 👤 [SivanLiu](https://github.com/SivanLiu) Starred [tu95/Skypro](https://github.com/tu95/Skypro)
   > Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, p...
@@ -40,6 +44,12 @@
 ### [mrexodia](https://github.com/mrexodia)
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Vitruves/msvc-osx](https://github.com/Vitruves/msvc-osx)
   > Microsoft's real MSVC compiler, running natively on Apple Silicon. No VM, no Wine.
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-x86](https://github.com/shina-lab/sail-x86)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [shina-lab/sail-llvm](https://github.com/shina-lab/sail-llvm)
+
+### [mytechnotalent](https://github.com/mytechnotalent)
+- 🍴 👤 [mytechnotalent](https://github.com/mytechnotalent) Forked [tgrysztar/fasmg](https://github.com/tgrysztar/fasmg) to [mytechnotalent/fasmg-arm64](https://github.com/mytechnotalent/fasmg-arm64)
+  > flat assembler g - adaptable assembly engine
 
 ### [ybdt](https://github.com/ybdt)
 - 🌟 👤 [ybdt](https://github.com/ybdt) Starred [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
@@ -47,11 +57,18 @@
 - 🌟 👤 [ybdt](https://github.com/ybdt) Starred [Carm1ne6/jailbreak-every-ai](https://github.com/Carm1ne6/jailbreak-every-ai)
   > One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One past...
 
+### [yhirose](https://github.com/yhirose)
+- 🌟 👤 [yhirose](https://github.com/yhirose) Starred [silvermine/quarry](https://github.com/silvermine/quarry)
+
+### [ylh440104](https://github.com/ylh440104)
+- 🌟 👤 [ylh440104](https://github.com/ylh440104) Starred [smallqurak-star/RuntimeVulkan](https://github.com/smallqurak-star/RuntimeVulkan)
+  > Portable 3D runtime and editor
+
 ### [ys1231](https://github.com/ys1231)
 - 🌟 👤 [ys1231](https://github.com/ys1231) Starred [hurmichov/pixel-eub](https://github.com/hurmichov/pixel-eub)
   > Experimental Tensor Pixel ROM Recovery utility: signed stages over USB serial, then fastboot verific...
 
 
 ---
-*最后更新于 2026-12-23 14:45:24 UTC*
+*最后更新于 2026-12-23 20:26:13 UTC*
 *历史记录保存在 `archive` 目录中。*
