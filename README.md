@@ -4,9 +4,9 @@
 
 ## 今日动态
 
-### [Mufanc](https://github.com/Mufanc)
-- 🌟 👤 [Mufanc](https://github.com/Mufanc) Starred [vsme/chinese-days](https://github.com/vsme/chinese-days)
-  > 中国法定节假日、调休和工作日、24节气查询，农历阳历互转，提供 JSON 文件，对非开发者，还提供 iCal 日历订阅，可供 Google Calendar、Apple Calendar、Micros...
+### [ChiChou](https://github.com/ChiChou)
+- 🍴 👤 [ChiChou](https://github.com/ChiChou) Forked [WireGuard/wireguard-apple](https://github.com/WireGuard/wireguard-apple) to [ChiChou/wireguard-apple](https://github.com/ChiChou/wireguard-apple)
+  > Mirror only. Official repository is at https://git.zx2c4.com/wireguard-apple
 
 ### [SsageParuders](https://github.com/SsageParuders)
 - 🌟 👤 [SsageParuders](https://github.com/SsageParuders) Starred [ZeroPointSix/outlookEmailPlus](https://github.com/ZeroPointSix/outlookEmailPlus)
@@ -24,12 +24,6 @@
 ### [es3n1n](https://github.com/es3n1n)
 - 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [musescore/muse_framework](https://github.com/musescore/muse_framework)
 
-### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [ehmo/imsg](https://github.com/ehmo/imsg)
-  > Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [DtcMan/fastload](https://github.com/DtcMan/fastload)
-  > Opens large x64 Windows programs in IDA much faster, ready to work with right away.
-
 ### [mustime](https://github.com/mustime)
 - 🌟 👤 [mustime](https://github.com/mustime) Starred [zhaoboy9692/iosstore-cli-go](https://github.com/zhaoboy9692/iosstore-cli-go)
   > Pure-Go, zero-CGO iOS App Store CLI and offline FairPlay IPA decryption toolkit
@@ -44,5 +38,5 @@
 
 
 ---
-*最后更新于 2026-12-24 16:06:10 UTC*
+*最后更新于 2026-12-24 21:48:36 UTC*
 *历史记录保存在 `archive` 目录中。*
