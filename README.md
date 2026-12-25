@@ -1,42 +1,33 @@
-# 每日 GitHub 动态 (2026-12-24)
+# 每日 GitHub 动态 (2026-12-25)
 
 我关注用户的今日公开动态 (每60分钟更新)。
 
 ## 今日动态
 
-### [ChiChou](https://github.com/ChiChou)
-- 🍴 👤 [ChiChou](https://github.com/ChiChou) Forked [WireGuard/wireguard-apple](https://github.com/WireGuard/wireguard-apple) to [ChiChou/wireguard-apple](https://github.com/ChiChou/wireguard-apple)
-  > Mirror only. Official repository is at https://git.zx2c4.com/wireguard-apple
+### [Haleclipse](https://github.com/Haleclipse)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [yetone/alma](https://github.com/yetone/alma)
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [KanghyuckMoon/slashfx](https://github.com/KanghyuckMoon/slashfx)
+  > Sword slash effects from a few numbers, exported as flipbooks for Unity and Godot
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ricocc/lol-vfx-style-guide](https://github.com/ricocc/lol-vfx-style-guide)
+  > 《英雄联盟 VFX 风格指南》的非官方阅读网站，多语言版本以及 PDF 
 
-### [SsageParuders](https://github.com/SsageParuders)
-- 🌟 👤 [SsageParuders](https://github.com/SsageParuders) Starred [ZeroPointSix/outlookEmailPlus](https://github.com/ZeroPointSix/outlookEmailPlus)
-  >  Outlookmail Plus: Designed Specifically for Registration  |  Outlookmail Plus：专为注册而生  |  
-- 🌟 👤 [SsageParuders](https://github.com/SsageParuders) Starred [daimon3332/OutlookRegister](https://github.com/daimon3332/OutlookRegister)
-  > Outlook/Hotmail account batch registration tool.                          Outlook / Hotmail 账号批量注册工具...
+### [JingMatrix](https://github.com/JingMatrix)
+- 🌟 👤 [JingMatrix](https://github.com/JingMatrix) Starred [CharlesPikachu/musicdl](https://github.com/CharlesPikachu/musicdl)
+  > Musicdl: A lightweight music downloader written in pure python. (轻量级无损音乐下载器，支持数十个音乐/有声读物平台，例如网易云音乐，Q...
 
-### [archercreat](https://github.com/archercreat)
-- 🍴 👤 [archercreat](https://github.com/archercreat) Forked [Security-Experts-Community/sandbox-cli](https://github.com/Security-Experts-Community/sandbox-cli) to [archercreat/sandbox-cli](https://github.com/archercreat/sandbox-cli)
-  > CLI instrument for easy working with PT Sandbox
+### [dmaivel](https://github.com/dmaivel)
+- 🍴 👤 [dmaivel](https://github.com/dmaivel) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [dmaivel/tern](https://github.com/dmaivel/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
-### [enenH](https://github.com/enenH)
-- 🌟 👤 [enenH](https://github.com/enenH) Starred [enenH/mrpcs_analysis](https://github.com/enenH/mrpcs_analysis)
+### [tytydraco](https://github.com/tytydraco)
+- 🌟 👤 [tytydraco](https://github.com/tytydraco) Starred [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native)
 
-### [es3n1n](https://github.com/es3n1n)
-- 🌟 👤 [es3n1n](https://github.com/es3n1n) Starred [musescore/muse_framework](https://github.com/musescore/muse_framework)
-
-### [mustime](https://github.com/mustime)
-- 🌟 👤 [mustime](https://github.com/mustime) Starred [zhaoboy9692/iosstore-cli-go](https://github.com/zhaoboy9692/iosstore-cli-go)
-  > Pure-Go, zero-CGO iOS App Store CLI and offline FairPlay IPA decryption toolkit
-- 🌟 👤 [mustime](https://github.com/mustime) Starred [SoyBeanMilkx/KernelTrace](https://github.com/SoyBeanMilkx/KernelTrace)
-  > High-performance ARM64 instruction-level tracer for Android powered by KernelPatch.
-
-### [sonyps5201314](https://github.com/sonyps5201314)
-- 🌟 👤 [sonyps5201314](https://github.com/sonyps5201314) Starred [freelyflyyy/dnSpy.MCP](https://github.com/freelyflyyy/dnSpy.MCP)
-  > An MCP Server for dnSpyEx, designed to enable AI-assisted .NET decompilation, code analysis, and rev...
-- 🌟 👤 [sonyps5201314](https://github.com/sonyps5201314) Starred [tuna1999/dnspy-mcp](https://github.com/tuna1999/dnspy-mcp)
-  > MCP extension for dnSpy
+### [zu1k](https://github.com/zu1k)
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
+  > Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 C...
 
 
 ---
-*最后更新于 2026-12-24 21:48:36 UTC*
+*最后更新于 2026-12-25 02:07:16 UTC*
 *历史记录保存在 `archive` 目录中。*
