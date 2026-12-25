@@ -4,6 +4,10 @@
 
 ## 今日动态
 
+### [0xbinder](https://github.com/0xbinder)
+- 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [frankheat/gingersnap](https://github.com/frankheat/gingersnap)
+  > Android HTTP(S) intercepting proxy, fully on-device
+
 ### [Haleclipse](https://github.com/Haleclipse)
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [yetone/alma](https://github.com/yetone/alma)
   > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
@@ -11,17 +15,57 @@
   > Sword slash effects from a few numbers, exported as flipbooks for Unity and Godot
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [ricocc/lol-vfx-style-guide](https://github.com/ricocc/lol-vfx-style-guide)
   > 《英雄联盟 VFX 风格指南》的非官方阅读网站，多语言版本以及 PDF 
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [tu95/Skypro](https://github.com/tu95/Skypro)
+  > Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, p...
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [pqrs-org/Karabiner-DriverKit-VirtualHIDDevice](https://github.com/pqrs-org/Karabiner-DriverKit-VirtualHIDDevice)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [gamedev-superpowers/gamedev-superpowers](https://github.com/gamedev-superpowers/gamedev-superpowers)
+  > Game development skills for AI agents, and an interactive handbook for humans
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime)
+  > A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary process...
 
 ### [JingMatrix](https://github.com/JingMatrix)
 - 🌟 👤 [JingMatrix](https://github.com/JingMatrix) Starred [CharlesPikachu/musicdl](https://github.com/CharlesPikachu/musicdl)
   > Musicdl: A lightweight music downloader written in pure python. (轻量级无损音乐下载器，支持数十个音乐/有声读物平台，例如网易云音乐，Q...
 
+### [MouriNaruto](https://github.com/MouriNaruto)
+- 🍴 👤 [MouriNaruto](https://github.com/MouriNaruto) Forked [hiyohiyo/CrystalDiskInfo](https://github.com/hiyohiyo/CrystalDiskInfo) to [K7ware/CrystalDiskInfo](https://github.com/K7ware/CrystalDiskInfo)
+  > CrystalDiskInfo
+
+### [SeeFlowerX](https://github.com/SeeFlowerX)
+- 🌟 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Starred [AlaIchhe/dsh-antigravity-acp](https://github.com/AlaIchhe/dsh-antigravity-acp)
+  > Google Antigravity ACP provider bundle for DeepSeek Harness — shared per-account processes, concurre...
+
 ### [dmaivel](https://github.com/dmaivel)
 - 🍴 👤 [dmaivel](https://github.com/dmaivel) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [dmaivel/tern](https://github.com/dmaivel/tern)
   > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 
-### [tytydraco](https://github.com/tytydraco)
-- 🌟 👤 [tytydraco](https://github.com/tytydraco) Starred [igawa6/peanuts-native](https://github.com/igawa6/peanuts-native)
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Senooy/nxnative](https://github.com/Senooy/nxnative)
+  > Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO re...
+
+### [mustime](https://github.com/mustime)
+- 🌟 👤 [mustime](https://github.com/mustime) Starred [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
+  > Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+
+### [sonyps5201314](https://github.com/sonyps5201314)
+- 🌟 👤 [sonyps5201314](https://github.com/sonyps5201314) Starred [warexify/VoodooHDA](https://github.com/warexify/VoodooHDA)
+  > Audio driver for devices compliant with the Intel High Definition Audio specification.
+- 🌟 👤 [sonyps5201314](https://github.com/sonyps5201314) Starred [CloverHackyColor/VoodooHDA](https://github.com/CloverHackyColor/VoodooHDA)
+  > Audio driver for macOS Intel
+
+### [therealdreg](https://github.com/therealdreg)
+- 🌟 👤 [therealdreg](https://github.com/therealdreg) Starred [therealdreg/rfsnitch](https://github.com/therealdreg/rfsnitch)
+  > Side-channel analysis (SCA) from scratch: SPA and CPA power attacks with RF transformers that snitch...
+
+### [veritas501](https://github.com/veritas501)
+- 🌟 👤 [veritas501](https://github.com/veritas501) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
+  > ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+
+### [yuchuangu85](https://github.com/yuchuangu85)
+- 🌟 👤 [yuchuangu85](https://github.com/yuchuangu85) Starred [karpathy/nanochat](https://github.com/karpathy/nanochat)
+  > The best ChatGPT that $100 can buy.
+- 🌟 👤 [yuchuangu85](https://github.com/yuchuangu85) Starred [karpathy/autoresearch](https://github.com/karpathy/autoresearch)
+  > AI agents running research on single-GPU nanochat training automatically
 
 ### [zu1k](https://github.com/zu1k)
 - 🌟 👤 [zu1k](https://github.com/zu1k) Starred [nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)
@@ -29,5 +73,5 @@
 
 
 ---
-*最后更新于 2026-12-25 02:07:16 UTC*
+*最后更新于 2026-12-25 09:50:40 UTC*
 *历史记录保存在 `archive` 目录中。*
