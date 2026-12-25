@@ -8,6 +8,10 @@
 - 🌟 👤 [0xbinder](https://github.com/0xbinder) Starred [frankheat/gingersnap](https://github.com/frankheat/gingersnap)
   > Android HTTP(S) intercepting proxy, fully on-device
 
+### [0xdea](https://github.com/0xdea)
+- 🌟 👤 [0xdea](https://github.com/0xdea) Starred [kismetwireless/userspace-wifi](https://github.com/kismetwireless/userspace-wifi)
+  > Cross-platform userspace implementation of Wi-Fi drivers
+
 ### [Haleclipse](https://github.com/Haleclipse)
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [yetone/alma](https://github.com/yetone/alma)
   > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
@@ -37,6 +41,10 @@
 - 🌟 👤 [Mufanc](https://github.com/Mufanc) Starred [RyensX/OpenCodex](https://github.com/RyensX/OpenCodex)
   > OpenCodex is a plugin for Codex (ChatGPT) that lets you access Codex directly from a web browser. It...
 
+### [R0rt1z2](https://github.com/R0rt1z2)
+- 🌟 👤 [R0rt1z2](https://github.com/R0rt1z2) Starred [mxpro1996/Re-Colletion](https://github.com/mxpro1996/Re-Colletion)
+  > My messy RE-Collection
+
 ### [SeeFlowerX](https://github.com/SeeFlowerX)
 - 🌟 👤 [SeeFlowerX](https://github.com/SeeFlowerX) Starred [AlaIchhe/dsh-antigravity-acp](https://github.com/AlaIchhe/dsh-antigravity-acp)
   > Google Antigravity ACP provider bundle for DeepSeek Harness — shared per-account processes, concurre...
@@ -44,6 +52,12 @@
 ### [cxxsheng](https://github.com/cxxsheng)
 - 🍴 👤 [cxxsheng](https://github.com/cxxsheng) Forked [CarryWang/kite-x402-explorer](https://github.com/CarryWang/kite-x402-explorer) to [cxxsheng/kite-x402-explorer](https://github.com/cxxsheng/kite-x402-explorer)
   > kite-x402-explorer
+
+### [divyam234](https://github.com/divyam234)
+- 🌟 👤 [divyam234](https://github.com/divyam234) Starred [daedlock/hyperbox](https://github.com/daedlock/hyperbox)
+  > Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.
+- 🌟 👤 [divyam234](https://github.com/divyam234) Starred [yetone/alma](https://github.com/yetone/alma)
+  > AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
 ### [dmaivel](https://github.com/dmaivel)
 - 🍴 👤 [dmaivel](https://github.com/dmaivel) Forked [stencil-hq/tern](https://github.com/stencil-hq/tern) to [dmaivel/tern](https://github.com/dmaivel/tern)
@@ -58,6 +72,12 @@
   > 680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.
 - 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [yandex-research/mmview](https://github.com/yandex-research/mmview)
   > Multiview ensemble for multimodal tabular data
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Supertech7/crucible](https://github.com/Supertech7/crucible)
+  > Crucible — a multi-architecture binary decompiler (RV32/RV64/x86-64/AArch64) that melts machine code...
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [sgl-project/sglang](https://github.com/sgl-project/sglang) to [hademarus/sglang](https://github.com/hademarus/sglang)
+  > SGLang is a high-performance serving framework for large language models and multimodal models.
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [vllm-project/vllm](https://github.com/vllm-project/vllm) to [hademarus/vllm](https://github.com/hademarus/vllm)
+  > A high-throughput and memory-efficient inference and serving engine for LLMs
 
 ### [mustime](https://github.com/mustime)
 - 🌟 👤 [mustime](https://github.com/mustime) Starred [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)
@@ -74,6 +94,8 @@
   > Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan
 - 🍴 👤 [sonyps5201314](https://github.com/sonyps5201314) Forked [CloverHackyColor/VoodooHDA](https://github.com/CloverHackyColor/VoodooHDA) to [sonyps5201314/VoodooHDA](https://github.com/sonyps5201314/VoodooHDA)
   > Audio driver for macOS Intel
+- 🍴 👤 [sonyps5201314](https://github.com/sonyps5201314) Forked [steelbrain/reims-util](https://github.com/steelbrain/reims-util) to [sonyps5201314/reims-util](https://github.com/sonyps5201314/reims-util)
+  > Utilities to support Reims vGPU
 
 ### [therealdreg](https://github.com/therealdreg)
 - 🌟 👤 [therealdreg](https://github.com/therealdreg) Starred [therealdreg/rfsnitch](https://github.com/therealdreg/rfsnitch)
@@ -97,5 +119,5 @@
 
 
 ---
-*最后更新于 2026-12-25 17:00:45 UTC*
+*最后更新于 2026-12-25 22:26:13 UTC*
 *历史记录保存在 `archive` 目录中。*
