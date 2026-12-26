@@ -37,6 +37,16 @@
 - 🌟 👤 [T5ive](https://github.com/T5ive) Starred [henrikekblad/rave](https://github.com/henrikekblad/rave)
   > All your email, chats, files and notes in one place, on your own server. Blazingly fast webmail with...
 
+### [ergrelet](https://github.com/ergrelet)
+- 🌟 👤 [ergrelet](https://github.com/ergrelet) Starred [eversinc33/Karyo](https://github.com/eversinc33/Karyo)
+  > Agent-first binary lifter and deobfuscation/devirtualization framework.
+
+### [mrexodia](https://github.com/mrexodia)
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [AZGDO/flex](https://github.com/AZGDO/flex)
+  > Razor-fast static x86-64 ELF64 & PE32+ decompiler written in Blood — benchmarks vs fast-decomp, IDA ...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [aftermathlabs/bintests](https://github.com/aftermathlabs/bintests)
+  > A large collection of 32bit and 64bit PE files useful for verifying the correctness of bin2bin trans...
+
 ### [mustime](https://github.com/mustime)
 - 🌟 👤 [mustime](https://github.com/mustime) Starred [itsivag/capdroid](https://github.com/itsivag/capdroid)
   > A tiny Android phone that lives in your Mac. Unofficial, built around the Android CLI's apksim.
@@ -57,5 +67,5 @@
 
 
 ---
-*最后更新于 2026-12-26 20:00:19 UTC*
+*最后更新于 2026-12-26 23:31:22 UTC*
 *历史记录保存在 `archive` 目录中。*
