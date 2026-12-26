@@ -4,6 +4,10 @@
 
 ## 今日动态
 
+### [Haleclipse](https://github.com/Haleclipse)
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [YPuddin-Neko/AirportItlwm-Continuity](https://github.com/YPuddin-Neko/AirportItlwm-Continuity)
+  > Native macOS Sequoia (15.2-15.8) Intel Wi-Fi & Bluetooth Continuity driver suite (AirportItlwm 2.5.1...
+
 ### [MiroKaku](https://github.com/MiroKaku)
 - 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
   > An AI skill that provides design intelligence for building professional UI/UX across multiple platfo...
@@ -23,6 +27,8 @@
   > ✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction
 - 🌟 👤 [SsageParuders](https://github.com/SsageParuders) Starred [celldock/celldock-for-mac](https://github.com/celldock/celldock-for-mac)
   > Use cellular network, SMS, and calls on your Mac.
+- 🍴 👤 [SsageParuders](https://github.com/SsageParuders) Forked [bulwarkmail/webmail](https://github.com/bulwarkmail/webmail) to [TokenKeyOne/tokenkey-mail](https://github.com/TokenKeyOne/tokenkey-mail)
+  > Self-hosted JMAP webmail for Stalwart Mail Server. Mail, calendar, contacts, and files in one client...
 
 ### [T5ive](https://github.com/T5ive)
 - 🌟 👤 [T5ive](https://github.com/T5ive) Starred [daedlock/hyperbox](https://github.com/daedlock/hyperbox)
@@ -32,11 +38,19 @@
 - 🌟 👤 [T5ive](https://github.com/T5ive) Starred [henrikekblad/rave](https://github.com/henrikekblad/rave)
   > All your email, chats, files and notes in one place, on your own server. Blazingly fast webmail with...
 
+### [mustime](https://github.com/mustime)
+- 🌟 👤 [mustime](https://github.com/mustime) Starred [itsivag/capdroid](https://github.com/itsivag/capdroid)
+  > A tiny Android phone that lives in your Mac. Unofficial, built around the Android CLI's apksim.
+
+### [phodal](https://github.com/phodal)
+- 🌟 👤 [phodal](https://github.com/phodal) Starred [phodal/memora](https://github.com/phodal/memora)
+  > Local-first context engine for coding agents. Explore code, tests and Git history, and recall approv...
+
 ### [sekaiacg](https://github.com/sekaiacg)
 - 🌟 👤 [sekaiacg](https://github.com/sekaiacg) Starred [YunZiA/xiaomi-interconnect](https://github.com/YunZiA/xiaomi-interconnect)
   > 非官方小米澎湃互联 (Xiaomi HyperOS Interconnect) 跨平台桌面客户端（Linux / Windows / macOS）：无需手机端额外 App 或 ADB，原生支持双向跨端...
 
 
 ---
-*最后更新于 2026-12-26 09:22:29 UTC*
+*最后更新于 2026-12-26 15:59:39 UTC*
 *历史记录保存在 `archive` 目录中。*
