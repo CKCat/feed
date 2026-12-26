@@ -4,9 +4,8 @@
 
 ## 今日动态
 
-### [Haleclipse](https://github.com/Haleclipse)
-- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [YPuddin-Neko/AirportItlwm-Continuity](https://github.com/YPuddin-Neko/AirportItlwm-Continuity)
-  > Native macOS Sequoia (15.2-15.8) Intel Wi-Fi & Bluetooth Continuity driver suite (AirportItlwm 2.5.1...
+### [KyuubiRan](https://github.com/KyuubiRan)
+- 🌟 👤 [KyuubiRan](https://github.com/KyuubiRan) Starred [zdg-kinlon/LaTaleClient](https://github.com/zdg-kinlon/LaTaleClient)
 
 ### [MiroKaku](https://github.com/MiroKaku)
 - 🌟 👤 [MiroKaku](https://github.com/MiroKaku) Starred [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
@@ -41,6 +40,8 @@
 ### [mustime](https://github.com/mustime)
 - 🌟 👤 [mustime](https://github.com/mustime) Starred [itsivag/capdroid](https://github.com/itsivag/capdroid)
   > A tiny Android phone that lives in your Mac. Unofficial, built around the Android CLI's apksim.
+- 🌟 👤 [mustime](https://github.com/mustime) Starred [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass)
+  > Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens wit...
 
 ### [phodal](https://github.com/phodal)
 - 🌟 👤 [phodal](https://github.com/phodal) Starred [phodal/memora](https://github.com/phodal/memora)
@@ -50,7 +51,11 @@
 - 🌟 👤 [sekaiacg](https://github.com/sekaiacg) Starred [YunZiA/xiaomi-interconnect](https://github.com/YunZiA/xiaomi-interconnect)
   > 非官方小米澎湃互联 (Xiaomi HyperOS Interconnect) 跨平台桌面客户端（Linux / Windows / macOS）：无需手机端额外 App 或 ADB，原生支持双向跨端...
 
+### [zu1k](https://github.com/zu1k)
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [quickjs-jit/quickjs-jit](https://github.com/quickjs-jit/quickjs-jit)
+  > High level bindings to the quickjs javascript engine
+
 
 ---
-*最后更新于 2026-12-26 15:59:39 UTC*
+*最后更新于 2026-12-26 20:00:19 UTC*
 *历史记录保存在 `archive` 目录中。*
