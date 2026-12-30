@@ -4,6 +4,10 @@
 
 ## 今日动态
 
+### [0xdea](https://github.com/0xdea)
+- 🌟 👤 [0xdea](https://github.com/0xdea) Starred [rderaison/bromure](https://github.com/rderaison/bromure)
+  > Proper sandboxing for agentic coding and web browsing
+
 ### [CYRUS-STUDIO](https://github.com/CYRUS-STUDIO)
 - 🌟 👤 [CYRUS-STUDIO](https://github.com/CYRUS-STUDIO) Starred [Sycun/CyberStrikeAI](https://github.com/Sycun/CyberStrikeAI)
   > CyberStrikeAI 个人维护主线：日常修复、功能优化与验证；选定改动通过独立 fork 向上游贡献。
@@ -42,6 +46,8 @@
 ### [acceleration3](https://github.com/acceleration3)
 - 🌟 👤 [acceleration3](https://github.com/acceleration3) Starred [TomasVSantos/genealogia-pt](https://github.com/TomasVSantos/genealogia-pt)
   > Genealogia portuguesa com ChatGPT ou Claude: método verificado, 49 fontes com nível de leitura, caso...
+- 🌟 👤 [acceleration3](https://github.com/acceleration3) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
+  > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
 
 ### [alexander-hanel](https://github.com/alexander-hanel)
 - 🌟 👤 [alexander-hanel](https://github.com/alexander-hanel) Starred [ItWasYou-SAM/AI-INFERENCE-ENGINEERING-FROM-SCRATCH](https://github.com/ItWasYou-SAM/AI-INFERENCE-ENGINEERING-FROM-SCRATCH)
@@ -49,10 +55,6 @@
 ### [crazyguitar](https://github.com/crazyguitar)
 - 🌟 👤 [crazyguitar](https://github.com/crazyguitar) Starred [QwenLM/FlashQLA](https://github.com/QwenLM/FlashQLA)
   > high-performance linear attention kernel library built on TileLang
-
-### [divyam234](https://github.com/divyam234)
-- 🍴 👤 [divyam234](https://github.com/divyam234) Forked [remorses/gpuix](https://github.com/remorses/gpuix) to [divyam234/gpuix](https://github.com/divyam234/gpuix)
-  > Node.js & Bun bindings for Zed’s GPUI. Build memory efficient native apps with React or Solid.js
 
 ### [iwxyi](https://github.com/iwxyi)
 - 🌟 👤 [iwxyi](https://github.com/iwxyi) Starred [storytold/craft-anything](https://github.com/storytold/craft-anything)
@@ -73,5 +75,5 @@
 
 
 ---
-*最后更新于 2026-12-30 16:51:17 UTC*
+*最后更新于 2026-12-30 22:39:38 UTC*
 *历史记录保存在 `archive` 目录中。*
