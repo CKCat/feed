@@ -4,9 +4,20 @@
 
 ## 今日动态
 
+### [CYRUS-STUDIO](https://github.com/CYRUS-STUDIO)
+- 🌟 👤 [CYRUS-STUDIO](https://github.com/CYRUS-STUDIO) Starred [Sycun/CyberStrikeAI](https://github.com/Sycun/CyberStrikeAI)
+  > CyberStrikeAI 个人维护主线：日常修复、功能优化与验证；选定改动通过独立 fork 向上游贡献。
+
 ### [Haleclipse](https://github.com/Haleclipse)
 - 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [AnInsomniacy/rayburst](https://github.com/AnInsomniacy/rayburst)
   > Redefining the open-source download manager
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)
+  > See, listen, and speak while thinking and acting.
+- 🌟 👤 [Haleclipse](https://github.com/Haleclipse) Starred [FELIXDAD/BetterEffects](https://github.com/FELIXDAD/BetterEffects)
+
+### [KuNgia09](https://github.com/KuNgia09)
+- 🌟 👤 [KuNgia09](https://github.com/KuNgia09) Starred [nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner)
+  > Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent tes...
 
 ### [LLeavesG](https://github.com/LLeavesG)
 - 🌟 👤 [LLeavesG](https://github.com/LLeavesG) Starred [sai2fast/zword](https://github.com/sai2fast/zword)
@@ -21,6 +32,8 @@
 ### [Mufanc](https://github.com/Mufanc)
 - 🌟 👤 [Mufanc](https://github.com/Mufanc) Starred [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside)
   > 岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry
+- 🌟 👤 [Mufanc](https://github.com/Mufanc) Starred [boa-dev/boa](https://github.com/boa-dev/boa)
+  > Boa is an embeddable Javascript engine written in Rust.
 
 ### [Umiade](https://github.com/Umiade)
 - 🌟 👤 [Umiade](https://github.com/Umiade) Starred [stencil-hq/tern](https://github.com/stencil-hq/tern)
@@ -30,21 +43,24 @@
 - 🌟 👤 [acceleration3](https://github.com/acceleration3) Starred [TomasVSantos/genealogia-pt](https://github.com/TomasVSantos/genealogia-pt)
   > Genealogia portuguesa com ChatGPT ou Claude: método verificado, 49 fontes com nível de leitura, caso...
 
+### [alexander-hanel](https://github.com/alexander-hanel)
+- 🌟 👤 [alexander-hanel](https://github.com/alexander-hanel) Starred [ItWasYou-SAM/AI-INFERENCE-ENGINEERING-FROM-SCRATCH](https://github.com/ItWasYou-SAM/AI-INFERENCE-ENGINEERING-FROM-SCRATCH)
+
 ### [crazyguitar](https://github.com/crazyguitar)
 - 🌟 👤 [crazyguitar](https://github.com/crazyguitar) Starred [QwenLM/FlashQLA](https://github.com/QwenLM/FlashQLA)
   > high-performance linear attention kernel library built on TileLang
 
-### [evilbinary](https://github.com/evilbinary)
-- 🌟 👤 [evilbinary](https://github.com/evilbinary) Starred [huggingface/pybot](https://github.com/huggingface/pybot)
-  > PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.
-- 🌟 👤 [evilbinary](https://github.com/evilbinary) Starred [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)
-  > Lightweight speech recognition library and collection of quantized INT4 models bringing competitive,...
+### [divyam234](https://github.com/divyam234)
+- 🍴 👤 [divyam234](https://github.com/divyam234) Forked [remorses/gpuix](https://github.com/remorses/gpuix) to [divyam234/gpuix](https://github.com/divyam234/gpuix)
+  > Node.js & Bun bindings for Zed’s GPUI. Build memory efficient native apps with React or Solid.js
 
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [TheOfficialFloW/Q-HEN](https://github.com/TheOfficialFloW/Q-HEN)
-  > Android 15 for PlayStation Portal
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [mrexodia/point_func](https://github.com/mrexodia/point_func)
-  > [Slop] Generator for SMT-hard 64-bit point functions.
+### [iwxyi](https://github.com/iwxyi)
+- 🌟 👤 [iwxyi](https://github.com/iwxyi) Starred [storytold/craft-anything](https://github.com/storytold/craft-anything)
+  > Craft Anything: understand how any software works, and craft your own.
+
+### [pwnipc](https://github.com/pwnipc)
+- 🌟 👤 [pwnipc](https://github.com/pwnipc) Starred [karjok/dexunprotector](https://github.com/karjok/dexunprotector)
+  > Best-effort reverse engineer static-first DEX recovery for DexProtector-protected Android apps. Offl...
 
 ### [yuchuangu85](https://github.com/yuchuangu85)
 - 🌟 👤 [yuchuangu85](https://github.com/yuchuangu85) Starred [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
@@ -57,5 +73,5 @@
 
 
 ---
-*最后更新于 2026-12-30 08:57:23 UTC*
+*最后更新于 2026-12-30 16:51:17 UTC*
 *历史记录保存在 `archive` 目录中。*
