@@ -56,16 +56,14 @@
 ### [eversinc33](https://github.com/eversinc33)
 - 🌟 👤 [eversinc33](https://github.com/eversinc33) Starred [felixm-pw/Hyper](https://github.com/felixm-pw/Hyper)
   > The modern animated Matrix client
+- 🌟 👤 [eversinc33](https://github.com/eversinc33) Starred [DgitalNarrative/gufo](https://github.com/DgitalNarrative/gufo)
+  > Max speed for DeepSeek-V4.1-Flash UD-Q2_K_XL on Strix Halo 121 GiB, without dropping Q2 quality.
 
-### [iGio90](https://github.com/iGio90)
-- 🚀 👤 [iGio90](https://github.com/iGio90) Made [iGio90/SeeLongerStar](https://github.com/iGio90/SeeLongerStar) public
-  > Single frames of 180, 240 and 300 s with a ZWO Seestar S50 Pro
-
-### [momo5502](https://github.com/momo5502)
-- 🌟 👤 [momo5502](https://github.com/momo5502) Starred [emilkowalski/skills](https://github.com/emilkowalski/skills)
-  > Skills for Designers and Engineers.
+### [mrexodia](https://github.com/mrexodia)
+- 🍴 👤 [mrexodia](https://github.com/mrexodia) Forked [rofl0r/microsocks](https://github.com/rofl0r/microsocks) to [mrexodia/microsocks](https://github.com/mrexodia/microsocks)
+  > tiny, portable SOCKS5 server with very moderate resource usage
 
 
 ---
-*最后更新于 2027-01-01 17:55:06 UTC*
+*最后更新于 2027-01-01 23:13:38 UTC*
 *历史记录保存在 `archive` 目录中。*
